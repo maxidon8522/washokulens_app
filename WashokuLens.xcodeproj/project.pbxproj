@@ -1,0 +1,611 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 63;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0187C3E9EA8B07253F20FD72 /* HowCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0D3ACFAE61887BDCED03B18 /* HowCardView.swift */; };
+		0F70366F17AC871023019830 /* MeaningPopup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B3A1E6A80F1D72C78F6549D /* MeaningPopup.swift */; };
+		1DB384561DE23B7DE04F4C41 /* ConfidenceGaugeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA78EA3E995AD8542C784E72 /* ConfidenceGaugeView.swift */; };
+		25809F47AE32DD9462522079 /* DemoStep.swift in Sources */ = {isa = PBXBuildFile; fileRef = 506EFF0F7C35792F81DAEE07 /* DemoStep.swift */; };
+		2BBC2FDCBD9132CC2A51F09F /* AboutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF03E3BD359A03A5C2324ED6 /* AboutView.swift */; };
+		2EDD8E4A0A7AFBAD2E6F5B00 /* StartMenuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4580B7BC4DB8315AAB94ED4C /* StartMenuView.swift */; };
+		2F58AB15492C111076CB926E /* RespectfulBiteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12708D652670C532785D0457 /* RespectfulBiteView.swift */; };
+		337E2A37C4EEE8851CA4C786 /* WashokuCategory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FB8BBC8C6A77123A16A445F /* WashokuCategory.swift */; };
+		33F7BC520760ACDACC35F476 /* AdaptiveAnimation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5019BADB07462090D703368B /* AdaptiveAnimation.swift */; };
+		34877D2ECFCAB64B74D4DB9F /* CaptureView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42C191537EC616360EA4A5E6 /* CaptureView.swift */; };
+		3777AD8FCAE0CD5C083EA70A /* WashokuData.json in Resources */ = {isa = PBXBuildFile; fileRef = CABE942783A7101225177E47 /* WashokuData.json */; };
+		3DAF73D3A319F1C5582F3EEA /* CategoryPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5E4E3C974A8475185945622 /* CategoryPickerView.swift */; };
+		3DF38CC88297899D4000A22F /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6400F78936BD7FD10531B451 /* HomeView.swift */; };
+		41FDE50916D1200C4EE2A165 /* KintsugiBackground.swift in Sources */ = {isa = PBXBuildFile; fileRef = 165A35B977238C1ABC698837 /* KintsugiBackground.swift */; };
+		4D263A2BFC27974D0AEC86A7 /* AutoplayController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45F6CA292A71A801CDDE330D /* AutoplayController.swift */; };
+		5661C1A7D6EAEE21CAB8A7A6 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 77D3C0AA8CB4BA97DB65C27F /* Assets.xcassets */; };
+		58EDDE0CE5DE23A7E0907BDD /* GuidedDemoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B438C4A50B9A8E7E306C67B /* GuidedDemoView.swift */; };
+		5F64D0357446233ACCC4BFFB /* UnidentifiedHeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FBE72FDDC14C53928E0622C /* UnidentifiedHeaderView.swift */; };
+		611BF9F9A1A0B85D48D711C4 /* Router.swift in Sources */ = {isa = PBXBuildFile; fileRef = 587C0CC431A711CAC4C34F28 /* Router.swift */; };
+		6B252D903891997C486A729B /* EmpathyAction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2460B4E8E70B98C65052D0FA /* EmpathyAction.swift */; };
+		72AA6031AEDB969EEC5A83EC /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BBF1DBF5C6A5BEB735C7C1D /* AppState.swift */; };
+		767B17BF22CDA32BFF6F8CC7 /* EmpathyMeterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA0E91BAFFF12E601D887869 /* EmpathyMeterView.swift */; };
+		7A3621125C2A13AF8C83C34E /* HapticsManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4191FD26AFEF4FD219C8194 /* HapticsManager.swift */; };
+		8467B3D146831BC39287FD73 /* WashokuClassifier.mlmodel in Sources */ = {isa = PBXBuildFile; fileRef = A3D0DA9660226C628E729F31 /* WashokuClassifier.mlmodel */; };
+		8D83822EFAE0CE71B016BEF6 /* TipCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 129F916ABD962A2CA11259FD /* TipCardView.swift */; };
+		A132362F5492201013ADA563 /* CulturalBadgeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F8301AA1AD8A88816CF27DC /* CulturalBadgeView.swift */; };
+		A302BD77E4C22E41AE423A74 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = E3C39CF3066107711CB1BC8A /* README.md */; };
+		A415F72AC5851EC97A181632 /* DataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEAF7462745CE041659F9594 /* DataService.swift */; };
+		B486A120B2DB5727BF125A20 /* QuickTourView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2203FE035E024F804A0B6B0 /* QuickTourView.swift */; };
+		BDDD2732957B3DF66792D182 /* ConfidenceLevel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8705A47ADC6873FCF9ACD604 /* ConfidenceLevel.swift */; };
+		C14801C3C9F394D8B1676A19 /* LearnView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63E91B91BDEB7140988184F2 /* LearnView.swift */; };
+		C1AF54870832B2987FA9FCAF /* ImageClassifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB992D6FB1E6414F15CFB7FD /* ImageClassifier.swift */; };
+		C29486A93722E00D43E0CF10 /* update_json.py in Resources */ = {isa = PBXBuildFile; fileRef = 4761B587ACF3FC01D4CB54B3 /* update_json.py */; };
+		C325CA0AB9FB5C1763389754 /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = A97D7FAD36477A3DF6127C34 /* DesignSystem.swift */; };
+		CA8479AE729DCDD64E050BCB /* WashokuLensApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95057AEBF4A518277C1CAC61 /* WashokuLensApp.swift */; };
+		D378B0E7BD79C8FFB667754C /* CulturalConfidence.swift in Sources */ = {isa = PBXBuildFile; fileRef = FEACCF0C1BB49AD328E66D3A /* CulturalConfidence.swift */; };
+		D4C3467DC5FD9621F39A2124 /* StoryCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6318CE45698E54CB7CB6C60E /* StoryCardView.swift */; };
+		D4EBF032EA52AA433145021D /* AccessibilityPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68C7DC7387F9BF5CC257A03A /* AccessibilityPreviewView.swift */; };
+		D4F287D42D0BB9AE78290425 /* DemoController.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF27F796448FA839DAE980A4 /* DemoController.swift */; };
+		E9CBE94EBA7A0C8119C4DCF3 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BD56ED76987AD8621463BF7 /* Constants.swift */; };
+		EC6061EC298A0B4A1684746F /* SaliencyEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53F4003AF0EA46F9CE3E49DC /* SaliencyEngine.swift */; };
+		F0BED5ECC72D9BB061BBD447 /* SourceCitationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2ABCFFEAADF7E17AA504D7D8 /* SourceCitationView.swift */; };
+		F6ACF87AB6BF9319AE430836 /* ExplainabilityView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAA79F8E7EB024A5C2D7B2A1 /* ExplainabilityView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0BBF1DBF5C6A5BEB735C7C1D /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		12708D652670C532785D0457 /* RespectfulBiteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RespectfulBiteView.swift; sourceTree = "<group>"; };
+		129F916ABD962A2CA11259FD /* TipCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TipCardView.swift; sourceTree = "<group>"; };
+		165A35B977238C1ABC698837 /* KintsugiBackground.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KintsugiBackground.swift; sourceTree = "<group>"; };
+		1A6A8C8E2F4F018417DC47AE /* WashokuLens.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WashokuLens.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1FBE72FDDC14C53928E0622C /* UnidentifiedHeaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UnidentifiedHeaderView.swift; sourceTree = "<group>"; };
+		2460B4E8E70B98C65052D0FA /* EmpathyAction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmpathyAction.swift; sourceTree = "<group>"; };
+		2ABCFFEAADF7E17AA504D7D8 /* SourceCitationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SourceCitationView.swift; sourceTree = "<group>"; };
+		2F8301AA1AD8A88816CF27DC /* CulturalBadgeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CulturalBadgeView.swift; sourceTree = "<group>"; };
+		2FB8BBC8C6A77123A16A445F /* WashokuCategory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WashokuCategory.swift; sourceTree = "<group>"; };
+		3BD56ED76987AD8621463BF7 /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+		42C191537EC616360EA4A5E6 /* CaptureView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptureView.swift; sourceTree = "<group>"; };
+		4580B7BC4DB8315AAB94ED4C /* StartMenuView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StartMenuView.swift; sourceTree = "<group>"; };
+		45F6CA292A71A801CDDE330D /* AutoplayController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AutoplayController.swift; sourceTree = "<group>"; };
+		4761B587ACF3FC01D4CB54B3 /* update_json.py */ = {isa = PBXFileReference; lastKnownFileType = text.script.python; path = update_json.py; sourceTree = "<group>"; };
+		5019BADB07462090D703368B /* AdaptiveAnimation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdaptiveAnimation.swift; sourceTree = "<group>"; };
+		506EFF0F7C35792F81DAEE07 /* DemoStep.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoStep.swift; sourceTree = "<group>"; };
+		53F4003AF0EA46F9CE3E49DC /* SaliencyEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaliencyEngine.swift; sourceTree = "<group>"; };
+		587C0CC431A711CAC4C34F28 /* Router.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Router.swift; sourceTree = "<group>"; };
+		6318CE45698E54CB7CB6C60E /* StoryCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoryCardView.swift; sourceTree = "<group>"; };
+		63E91B91BDEB7140988184F2 /* LearnView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearnView.swift; sourceTree = "<group>"; };
+		6400F78936BD7FD10531B451 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		68C7DC7387F9BF5CC257A03A /* AccessibilityPreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccessibilityPreviewView.swift; sourceTree = "<group>"; };
+		6B438C4A50B9A8E7E306C67B /* GuidedDemoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuidedDemoView.swift; sourceTree = "<group>"; };
+		77D3C0AA8CB4BA97DB65C27F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		8705A47ADC6873FCF9ACD604 /* ConfidenceLevel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConfidenceLevel.swift; sourceTree = "<group>"; };
+		95057AEBF4A518277C1CAC61 /* WashokuLensApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WashokuLensApp.swift; sourceTree = "<group>"; };
+		9B3A1E6A80F1D72C78F6549D /* MeaningPopup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeaningPopup.swift; sourceTree = "<group>"; };
+		A3D0DA9660226C628E729F31 /* WashokuClassifier.mlmodel */ = {isa = PBXFileReference; lastKnownFileType = file.mlmodel; path = WashokuClassifier.mlmodel; sourceTree = "<group>"; };
+		A97D7FAD36477A3DF6127C34 /* DesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem.swift; sourceTree = "<group>"; };
+		AEAF7462745CE041659F9594 /* DataService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataService.swift; sourceTree = "<group>"; };
+		B2203FE035E024F804A0B6B0 /* QuickTourView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickTourView.swift; sourceTree = "<group>"; };
+		B5E4E3C974A8475185945622 /* CategoryPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryPickerView.swift; sourceTree = "<group>"; };
+		CA78EA3E995AD8542C784E72 /* ConfidenceGaugeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConfidenceGaugeView.swift; sourceTree = "<group>"; };
+		CABE942783A7101225177E47 /* WashokuData.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = WashokuData.json; sourceTree = "<group>"; };
+		CB992D6FB1E6414F15CFB7FD /* ImageClassifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageClassifier.swift; sourceTree = "<group>"; };
+		CF03E3BD359A03A5C2324ED6 /* AboutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutView.swift; sourceTree = "<group>"; };
+		CF27F796448FA839DAE980A4 /* DemoController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoController.swift; sourceTree = "<group>"; };
+		DA0E91BAFFF12E601D887869 /* EmpathyMeterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmpathyMeterView.swift; sourceTree = "<group>"; };
+		E3C39CF3066107711CB1BC8A /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		E4191FD26AFEF4FD219C8194 /* HapticsManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticsManager.swift; sourceTree = "<group>"; };
+		EAA79F8E7EB024A5C2D7B2A1 /* ExplainabilityView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExplainabilityView.swift; sourceTree = "<group>"; };
+		F0D3ACFAE61887BDCED03B18 /* HowCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HowCardView.swift; sourceTree = "<group>"; };
+		FEACCF0C1BB49AD328E66D3A /* CulturalConfidence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CulturalConfidence.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0C8746ABD16E872D7ABD3057 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				45F6CA292A71A801CDDE330D /* AutoplayController.swift */,
+				CF27F796448FA839DAE980A4 /* DemoController.swift */,
+				E4191FD26AFEF4FD219C8194 /* HapticsManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		1EBB1FC0898C0D04F8A57654 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				E3C39CF3066107711CB1BC8A /* README.md */,
+				4761B587ACF3FC01D4CB54B3 /* update_json.py */,
+				A3D0DA9660226C628E729F31 /* WashokuClassifier.mlmodel */,
+				CABE942783A7101225177E47 /* WashokuData.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		29E2405BCFD52463F34B55B4 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1A6A8C8E2F4F018417DC47AE /* WashokuLens.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		335945C56766E8A8AD6D179A /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				CB992D6FB1E6414F15CFB7FD /* ImageClassifier.swift */,
+				53F4003AF0EA46F9CE3E49DC /* SaliencyEngine.swift */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		63A892EAEC0569C98EA9E55F /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				6400F78936BD7FD10531B451 /* HomeView.swift */,
+				4580B7BC4DB8315AAB94ED4C /* StartMenuView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		666598F1CFCE4B220A2F3950 /* Capture */ = {
+			isa = PBXGroup;
+			children = (
+				42C191537EC616360EA4A5E6 /* CaptureView.swift */,
+			);
+			path = Capture;
+			sourceTree = "<group>";
+		};
+		8520B3FCCE94C7F810234066 /* Accessibility */ = {
+			isa = PBXGroup;
+			children = (
+				68C7DC7387F9BF5CC257A03A /* AccessibilityPreviewView.swift */,
+			);
+			path = Accessibility;
+			sourceTree = "<group>";
+		};
+		89EA8BE7FD146396252A4AC6 /* About */ = {
+			isa = PBXGroup;
+			children = (
+				CF03E3BD359A03A5C2324ED6 /* AboutView.swift */,
+			);
+			path = About;
+			sourceTree = "<group>";
+		};
+		95AE8424EFFB6DE54A17E3DB = {
+			isa = PBXGroup;
+			children = (
+				A9D03075BA7860644CB38F25 /* WashokuLensAppCore */,
+				29E2405BCFD52463F34B55B4 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9EBB8690C19D30FF6D6C50FB /* Demo */ = {
+			isa = PBXGroup;
+			children = (
+				6B438C4A50B9A8E7E306C67B /* GuidedDemoView.swift */,
+				B2203FE035E024F804A0B6B0 /* QuickTourView.swift */,
+			);
+			path = Demo;
+			sourceTree = "<group>";
+		};
+		A9D03075BA7860644CB38F25 /* WashokuLensAppCore */ = {
+			isa = PBXGroup;
+			children = (
+				77D3C0AA8CB4BA97DB65C27F /* Assets.xcassets */,
+				95057AEBF4A518277C1CAC61 /* WashokuLensApp.swift */,
+				B95FCDDE53DFBD686A42B046 /* App */,
+				DCB530A535EF6906E2E9EB62 /* Data */,
+				335945C56766E8A8AD6D179A /* Features */,
+				1EBB1FC0898C0D04F8A57654 /* Resources */,
+				0C8746ABD16E872D7ABD3057 /* Services */,
+				BA0F8E6E0B9DC278EC9BBCC8 /* UI */,
+				FD63DCABFF3486B0AAB5E80A /* Utils */,
+			);
+			path = WashokuLensAppCore;
+			sourceTree = "<group>";
+		};
+		B95FCDDE53DFBD686A42B046 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				0BBF1DBF5C6A5BEB735C7C1D /* AppState.swift */,
+				3BD56ED76987AD8621463BF7 /* Constants.swift */,
+				587C0CC431A711CAC4C34F28 /* Router.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		B9F36AB67D82B6C9AF4B4B39 /* Learn */ = {
+			isa = PBXGroup;
+			children = (
+				CA78EA3E995AD8542C784E72 /* ConfidenceGaugeView.swift */,
+				DA0E91BAFFF12E601D887869 /* EmpathyMeterView.swift */,
+				EAA79F8E7EB024A5C2D7B2A1 /* ExplainabilityView.swift */,
+				63E91B91BDEB7140988184F2 /* LearnView.swift */,
+				12708D652670C532785D0457 /* RespectfulBiteView.swift */,
+				1FBE72FDDC14C53928E0622C /* UnidentifiedHeaderView.swift */,
+				F3C6F6D49398230E5A13E527 /* Components */,
+			);
+			path = Learn;
+			sourceTree = "<group>";
+		};
+		BA0F8E6E0B9DC278EC9BBCC8 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				89EA8BE7FD146396252A4AC6 /* About */,
+				8520B3FCCE94C7F810234066 /* Accessibility */,
+				666598F1CFCE4B220A2F3950 /* Capture */,
+				9EBB8690C19D30FF6D6C50FB /* Demo */,
+				63A892EAEC0569C98EA9E55F /* Home */,
+				B9F36AB67D82B6C9AF4B4B39 /* Learn */,
+				D64230946FD021993DBB0CAE /* Picker */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		BD7A2A5C47CEC8DC53385684 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				8705A47ADC6873FCF9ACD604 /* ConfidenceLevel.swift */,
+				FEACCF0C1BB49AD328E66D3A /* CulturalConfidence.swift */,
+				506EFF0F7C35792F81DAEE07 /* DemoStep.swift */,
+				2460B4E8E70B98C65052D0FA /* EmpathyAction.swift */,
+				2FB8BBC8C6A77123A16A445F /* WashokuCategory.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		D64230946FD021993DBB0CAE /* Picker */ = {
+			isa = PBXGroup;
+			children = (
+				B5E4E3C974A8475185945622 /* CategoryPickerView.swift */,
+			);
+			path = Picker;
+			sourceTree = "<group>";
+		};
+		DCB530A535EF6906E2E9EB62 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				AEAF7462745CE041659F9594 /* DataService.swift */,
+				BD7A2A5C47CEC8DC53385684 /* Models */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		F3C6F6D49398230E5A13E527 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				2F8301AA1AD8A88816CF27DC /* CulturalBadgeView.swift */,
+				F0D3ACFAE61887BDCED03B18 /* HowCardView.swift */,
+				9B3A1E6A80F1D72C78F6549D /* MeaningPopup.swift */,
+				2ABCFFEAADF7E17AA504D7D8 /* SourceCitationView.swift */,
+				6318CE45698E54CB7CB6C60E /* StoryCardView.swift */,
+				129F916ABD962A2CA11259FD /* TipCardView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		FD63DCABFF3486B0AAB5E80A /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				5019BADB07462090D703368B /* AdaptiveAnimation.swift */,
+				A97D7FAD36477A3DF6127C34 /* DesignSystem.swift */,
+				165A35B977238C1ABC698837 /* KintsugiBackground.swift */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		BD127F6FBAC324DB466C8164 /* WashokuLens */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D1911104E5E21C275A69DB60 /* Build configuration list for PBXNativeTarget "WashokuLens" */;
+			buildPhases = (
+				248A60A8935A3FE525527E1B /* Sources */,
+				5EC4D7D0B8844CEE0642D167 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = WashokuLens;
+			packageProductDependencies = (
+			);
+			productName = WashokuLens;
+			productReference = 1A6A8C8E2F4F018417DC47AE /* WashokuLens.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		84E9C5A99C841CB479B715C1 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					BD127F6FBAC324DB466C8164 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 2B7FAFDC24BDF2B0EFD3F59D /* Build configuration list for PBXProject "WashokuLens" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 95AE8424EFFB6DE54A17E3DB;
+			minimizedProjectReferenceProxies = 1;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BD127F6FBAC324DB466C8164 /* WashokuLens */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		5EC4D7D0B8844CEE0642D167 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5661C1A7D6EAEE21CAB8A7A6 /* Assets.xcassets in Resources */,
+				A302BD77E4C22E41AE423A74 /* README.md in Resources */,
+				3777AD8FCAE0CD5C083EA70A /* WashokuData.json in Resources */,
+				C29486A93722E00D43E0CF10 /* update_json.py in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		248A60A8935A3FE525527E1B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2BBC2FDCBD9132CC2A51F09F /* AboutView.swift in Sources */,
+				D4EBF032EA52AA433145021D /* AccessibilityPreviewView.swift in Sources */,
+				33F7BC520760ACDACC35F476 /* AdaptiveAnimation.swift in Sources */,
+				72AA6031AEDB969EEC5A83EC /* AppState.swift in Sources */,
+				4D263A2BFC27974D0AEC86A7 /* AutoplayController.swift in Sources */,
+				34877D2ECFCAB64B74D4DB9F /* CaptureView.swift in Sources */,
+				3DAF73D3A319F1C5582F3EEA /* CategoryPickerView.swift in Sources */,
+				1DB384561DE23B7DE04F4C41 /* ConfidenceGaugeView.swift in Sources */,
+				BDDD2732957B3DF66792D182 /* ConfidenceLevel.swift in Sources */,
+				E9CBE94EBA7A0C8119C4DCF3 /* Constants.swift in Sources */,
+				A132362F5492201013ADA563 /* CulturalBadgeView.swift in Sources */,
+				D378B0E7BD79C8FFB667754C /* CulturalConfidence.swift in Sources */,
+				A415F72AC5851EC97A181632 /* DataService.swift in Sources */,
+				D4F287D42D0BB9AE78290425 /* DemoController.swift in Sources */,
+				25809F47AE32DD9462522079 /* DemoStep.swift in Sources */,
+				C325CA0AB9FB5C1763389754 /* DesignSystem.swift in Sources */,
+				6B252D903891997C486A729B /* EmpathyAction.swift in Sources */,
+				767B17BF22CDA32BFF6F8CC7 /* EmpathyMeterView.swift in Sources */,
+				F6ACF87AB6BF9319AE430836 /* ExplainabilityView.swift in Sources */,
+				58EDDE0CE5DE23A7E0907BDD /* GuidedDemoView.swift in Sources */,
+				7A3621125C2A13AF8C83C34E /* HapticsManager.swift in Sources */,
+				3DF38CC88297899D4000A22F /* HomeView.swift in Sources */,
+				0187C3E9EA8B07253F20FD72 /* HowCardView.swift in Sources */,
+				C1AF54870832B2987FA9FCAF /* ImageClassifier.swift in Sources */,
+				41FDE50916D1200C4EE2A165 /* KintsugiBackground.swift in Sources */,
+				C14801C3C9F394D8B1676A19 /* LearnView.swift in Sources */,
+				0F70366F17AC871023019830 /* MeaningPopup.swift in Sources */,
+				B486A120B2DB5727BF125A20 /* QuickTourView.swift in Sources */,
+				2F58AB15492C111076CB926E /* RespectfulBiteView.swift in Sources */,
+				611BF9F9A1A0B85D48D711C4 /* Router.swift in Sources */,
+				EC6061EC298A0B4A1684746F /* SaliencyEngine.swift in Sources */,
+				F0BED5ECC72D9BB061BBD447 /* SourceCitationView.swift in Sources */,
+				2EDD8E4A0A7AFBAD2E6F5B00 /* StartMenuView.swift in Sources */,
+				D4C3467DC5FD9621F39A2124 /* StoryCardView.swift in Sources */,
+				8D83822EFAE0CE71B016BEF6 /* TipCardView.swift in Sources */,
+				5F64D0357446233ACCC4BFFB /* UnidentifiedHeaderView.swift in Sources */,
+				337E2A37C4EEE8851CA4C786 /* WashokuCategory.swift in Sources */,
+				8467B3D146831BC39287FD73 /* WashokuClassifier.mlmodel in Sources */,
+				CA8479AE729DCDD64E050BCB /* WashokuLensApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		3D7739CE8970C7B0926E0AC5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = B6QZAU5YR5;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "We need access to the camera to scan meals.";
+
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.murakamimaxi.WashokuLens;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		55DB4D9AB03656B08A38B8A8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		5C2B96BFA62B480733CE1CEB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		D0C27EA6EEC1FABC876BC7E4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = B6QZAU5YR5;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "We need access to the camera to scan meals.";
+
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.murakamimaxi.WashokuLens;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2B7FAFDC24BDF2B0EFD3F59D /* Build configuration list for PBXProject "WashokuLens" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				55DB4D9AB03656B08A38B8A8 /* Debug */,
+				5C2B96BFA62B480733CE1CEB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D1911104E5E21C275A69DB60 /* Build configuration list for PBXNativeTarget "WashokuLens" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3D7739CE8970C7B0926E0AC5 /* Debug */,
+				D0C27EA6EEC1FABC876BC7E4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 84E9C5A99C841CB479B715C1 /* Project object */;
+}

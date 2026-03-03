@@ -1,0 +1,1157 @@
+{
+  "sources": [
+    {
+      "id": "src_washoku_guide",
+      "citation": "Barber, K. (2020). The Washoku Way: Japan's Nuanced Food Culture. Tokyo: Kodansha International.",
+      "type": "book"
+    },
+    {
+      "id": "src_sushi_history",
+      "citation": "Issenberg, S. (2007). The Sushi Economy: Globalization and the Making of a Modern Delicacy. New York: Gotham Books.",
+      "type": "book"
+    },
+    {
+      "id": "src_ramen_culture",
+      "citation": "Kushner, B. (2012). Slurp! A Social and Culinary History of Ramen. Leiden: Global Oriental.",
+      "type": "book"
+    },
+    {
+      "id": "src_japanese_cuisine",
+      "citation": "Hosking, R. (2015). A Dictionary of Japanese Food: Ingredients and Culture. Tokyo: Tuttle Publishing.",
+      "type": "book"
+    },
+    {
+      "id": "src_maff",
+      "citation": "Ministry of Agriculture, Forestry and Fisheries of Japan. (2023). Washoku: Traditional Dietary Cultures of the Japanese.",
+      "type": "web"
+    },
+    {
+      "id": "src_unesco",
+      "citation": "UNESCO (2013). Washoku, traditional dietary cultures of the Japanese, notably for the celebration of New Year. Intangible Cultural Heritage.",
+      "type": "web"
+    },
+    {
+      "id": "src_wagashi_art",
+      "citation": "Kondo, T. (2018). The Art of Wagashi. Kyoto Traditional Confectionery.",
+      "type": "book"
+    },
+    {
+      "id": "src_meat_history",
+      "citation": "Ishige, N. (2001). The History and Culture of Japanese Food. Kegan Paul.",
+      "type": "book"
+    },
+    {
+      "id": "src_yakitori_culture",
+      "citation": "Ono, T. (2011). Japanese Soul Cooking. Ten Speed Press.",
+      "type": "book"
+    }
+  ],
+  "categories": [
+    {
+      "id": "sushi",
+      "displayName": "Sushi",
+      "pronunciation": "すし (soo-shee)",
+      "emoji": "🍣",
+      "cards": {
+        "how": {
+          "title": "How to Eat Sushi",
+          "culturalDisclaimer": "These are common practices in Japan, but each sushi restaurant may have its own style. When in doubt, observe locals or ask the chef politely.",
+          "sourceID": "src_washoku_guide",
+          "confidenceBadge": "common",
+          "steps": [
+            {
+              "instruction": "Pick up the sushi with your fingers or chopsticks — both are acceptable.",
+              "why": "Sushi was originally street food eaten by hand. Using fingers is traditional and gives better control."
+            },
+            {
+              "instruction": "Turn the piece upside-down so the fish side faces your tongue.",
+              "why": "This lets you taste the fish first, which is the star of the dish."
+            },
+            {
+              "instruction": "Dip only the fish lightly into soy sauce — never the rice.",
+              "why": "Over-soaking masks the delicate flavor the chef carefully balanced. The rice is already seasoned with vinegar."
+            },
+            {
+              "instruction": "Eat the piece in one bite if possible.",
+              "why": "Sushi is crafted as a single harmonious bite. Splitting it apart disrupts the texture and balance."
+            },
+            {
+              "instruction": "Use pickled ginger (gari) between different types to cleanse your palate.",
+              "why": "Gari resets your taste buds so you can fully appreciate the next piece. It is not a topping."
+            }
+          ],
+          "doNot": "Do not mix wasabi into your soy sauce — the chef has already placed the right amount between the fish and rice."
+        },
+        "story": {
+          "title": "The Story Behind Sushi",
+          "body": "Sushi began as a preservation method in Southeast Asia over 2,000 years ago, where fish was packed in fermented rice to prevent spoilage. When the technique reached Japan, it evolved dramatically. By the Edo period (1603–1868), Tokyo's street vendors created 'hayazushi' — fast sushi with vinegared rice — giving birth to the hand-pressed nigiri we know today. What started as humble street food became one of the world's most refined culinary arts.",
+          "confidenceBadge": "common",
+          "symbolisms": [
+            {
+              "keyword": "Prosperity",
+              "emoji": "💰",
+              "meaning": "Sushi's key ingredient, rice, has been a symbol of wealth and prosperity in Japan for centuries. The word 'sushi' itself is sometimes written with characters meaning 'longevity' and 'celebration.'",
+              "sourceID": "src_sushi_history"
+            },
+            {
+              "keyword": "Longevity",
+              "emoji": "🎋",
+              "meaning": "Ebi (shrimp) sushi is especially associated with long life because the curved shape of a shrimp resembles an elderly person's bent back — a visual metaphor for living to old age.",
+              "sourceID": "src_washoku_guide"
+            },
+            {
+              "keyword": "Celebration",
+              "emoji": "🎉",
+              "meaning": "Sushi is a staple at celebrations, from New Year's (Osechi) to birthdays. Serving sushi signals that an occasion is special and worth savoring together.",
+              "sourceID": "src_washoku_guide"
+            }
+          ]
+        },
+        "tip": {
+          "title": "Tips for Your Visit",
+          "confidenceBadge": "varies",
+          "orderingTip": "At a conveyor-belt (kaiten) restaurant, grab plates as they pass. At a counter, say 'Omakase de' to let the chef choose for you — it's often the best experience.",
+          "flavorTwist": "Try tamago (egg) sushi — it's often considered a measure of a sushi chef's true skill, and its subtle sweetness surprises many first-time visitors.",
+          "phrases": [
+            {
+              "phrase": "Oishi desu",
+              "meaning": "This is delicious"
+            },
+            {
+              "phrase": "Omakase de onegaishimasu",
+              "meaning": "I'll leave it to you (chef's choice)"
+            },
+            {
+              "phrase": "Okaikei onegaishimasu",
+              "meaning": "Check, please"
+            }
+          ],
+          "nextTimeTip": "Next time, try sitting at the counter and ordering one piece at a time — it's the most authentic way to experience sushi.",
+          "respectfulFallback": "Could you show me how to eat this properly?"
+        }
+      }
+    },
+    {
+      "id": "sashimi",
+      "displayName": "Sashimi",
+      "pronunciation": "さしみ (sah-shee-mee)",
+      "emoji": "🐟",
+      "cards": {
+        "how": {
+          "title": "How to Eat Sashimi",
+          "culturalDisclaimer": "Sashimi etiquette varies by restaurant formality. These are widely accepted practices.",
+          "sourceID": "src_washoku_guide",
+          "confidenceBadge": "common",
+          "steps": [
+            {
+              "instruction": "Start with lighter, white-fleshed fish and move to richer, darker fish.",
+              "why": "This mirrors the chef's intended flavor progression — delicate tai (sea bream) before rich toro (fatty tuna) prevents overwhelming your palate."
+            },
+            {
+              "instruction": "Dip the fish lightly into soy sauce — just the tip.",
+              "why": "Sashimi-grade fish has subtle flavors that too much soy sauce completely masks. The chef selects fish for its natural taste."
+            },
+            {
+              "instruction": "Place a tiny amount of wasabi directly on the fish, not in the soy sauce.",
+              "why": "Mixing wasabi into soy sauce (called 'wasabi jouyu') dulls both flavors. A small dab on the fish creates a clean, sharp contrast."
+            },
+            {
+              "instruction": "Eat each piece in one bite.",
+              "why": "Sashimi slices are cut to the ideal size for one bite. Biting them in half changes the texture the chef intended."
+            }
+          ],
+          "doNot": "Don't pile wasabi into your soy sauce dish — it's considered poor form at quality sashimi restaurants and muddles the flavors."
+        },
+        "story": {
+          "title": "The Story Behind Sashimi",
+          "body": "Sashimi — meaning 'pierced body' — dates back over 500 years in Japan. Unlike sushi, which pairs fish with vinegared rice, sashimi celebrates the fish completely unadorned. The art lies entirely in the knife. A sashimi chef's blade (yanagiba) is sharpened on only one side, allowing cuts so clean they don't crush a single cell of the fish. This preserves texture and prevents the 'fishy' taste that comes from damaged cells leaking. The thickness of each cut is deliberate: thicker for firm fish, paper-thin for delicate ones.",
+          "confidenceBadge": "common",
+          "symbolisms": [
+            {
+              "keyword": "Purity",
+              "emoji": "💎",
+              "meaning": "Sashimi's simplicity — raw fish, nothing more — represents the Japanese ideal of appreciating ingredients in their purest form, without disguise.",
+              "sourceID": "src_washoku_guide"
+            },
+            {
+              "keyword": "Mastery",
+              "emoji": "🔪",
+              "meaning": "The saying 'a sashimi chef's skill is in the cut, not the seasoning' reflects decades of training devoted to a single knife technique.",
+              "sourceID": "src_sushi_history"
+            }
+          ]
+        },
+        "tip": {
+          "title": "Tips for Your Visit",
+          "confidenceBadge": "varies",
+          "orderingTip": "At an izakaya, 'Sashimi moriawase' (assorted sashimi platter) is the best way to try multiple varieties. The chef will select the best fish of the day.",
+          "flavorTwist": "Try dipping in ponzu (citrus soy sauce) instead of regular soy sauce for a refreshing twist — especially delicious with white fish.",
+          "phrases": [
+            {
+              "phrase": "Sashimi moriawase kudasai",
+              "meaning": "An assorted sashimi platter, please"
+            },
+            {
+              "phrase": "Kyou no osusume wa?",
+              "meaning": "What's today's recommendation?"
+            }
+          ],
+          "nextTimeTip": "Ask the chef what's freshest today — seasonal fish (shun no sakana) is always the highlight.",
+          "respectfulFallback": "Which fish do you recommend I try first?"
+        }
+      }
+    },
+    {
+      "id": "ramen",
+      "displayName": "Ramen",
+      "pronunciation": "ラーメン (rah-men)",
+      "emoji": "🍜",
+      "cards": {
+        "how": {
+          "title": "How to Eat Ramen",
+          "culturalDisclaimer": "Ramen etiquette is relaxed compared to formal Japanese dining. These tips reflect common local habits.",
+          "sourceID": "src_ramen_culture",
+          "confidenceBadge": "common",
+          "steps": [
+            {
+              "instruction": "Slurp your noodles loudly — it's not just acceptable, it's encouraged.",
+              "why": "Slurping aerates the hot noodles, cooling them and enhancing flavor. It also signals enjoyment to the chef."
+            },
+            {
+              "instruction": "Eat noodles first before they get soggy.",
+              "why": "Ramen noodles absorb broth quickly and lose their ideal texture. The chef times the cook precisely."
+            },
+            {
+              "instruction": "Alternate between noodles, broth sips, and toppings.",
+              "why": "This lets you experience each component and how they interact, rather than eating monotonously."
+            },
+            {
+              "instruction": "Lift the bowl to drink the remaining broth directly.",
+              "why": "Using a spoon for every sip is fine too, but lifting the bowl is the traditional and efficient way."
+            }
+          ],
+          "doNot": "Don't linger too long — ramen is best piping hot. Many shops have a quick turnover culture."
+        },
+        "story": {
+          "title": "The Story Behind Ramen",
+          "body": "Ramen arrived in Japan via Chinese immigrants in the late 1800s and was originally called 'shina soba' (Chinese noodles). After WWII, cheap American wheat flour flooded Japan, and ramen shops exploded in popularity as affordable, filling meals for a rebuilding nation. Each region developed its own style: Sapporo's miso, Hakata's tonkotsu, Tokyo's shoyu. Today, ramen is both comfort food and high art, with chefs dedicating decades to perfecting a single bowl.",
+          "confidenceBadge": "common",
+          "symbolisms": [
+            {
+              "keyword": "Resilience",
+              "emoji": "💪",
+              "meaning": "Ramen's post-war rise symbolizes Japan's ability to take foreign influences and transform them into something uniquely Japanese — a culinary metaphor for national reinvention.",
+              "sourceID": "src_ramen_culture"
+            },
+            {
+              "keyword": "Regional Pride",
+              "emoji": "🗾",
+              "meaning": "Each region's signature ramen reflects local ingredients and identity. Asking someone their favorite ramen style is like asking where they're from.",
+              "sourceID": "src_ramen_culture"
+            }
+          ]
+        },
+        "tip": {
+          "title": "Tips for Your Visit",
+          "confidenceBadge": "common",
+          "orderingTip": "Many ramen shops use a ticket machine (券売機, kenbaiki) — buy your ticket before sitting down. Press the button with a picture or ask staff for help.",
+          "flavorTwist": "Ask for 'kaedama' (替え玉) — a noodle refill — when you finish your noodles but still have broth left. It's usually just ¥100–200.",
+          "phrases": [
+            {
+              "phrase": "Kaedama kudasai",
+              "meaning": "Another serving of noodles, please"
+            },
+            {
+              "phrase": "Katamen de",
+              "meaning": "Firm noodles, please"
+            }
+          ],
+          "nextTimeTip": "Try different regional styles — each one tells a story about its hometown.",
+          "respectfulFallback": "What noodle firmness do you recommend?"
+        }
+      }
+    },
+    {
+      "id": "tempura",
+      "displayName": "Tempura",
+      "pronunciation": "てんぷら (tem-poo-rah)",
+      "emoji": "🍤",
+      "cards": {
+        "how": {
+          "title": "How to Eat Tempura",
+          "culturalDisclaimer": "Tempura etiquette depends on the setting — high-end counter restaurants differ from casual spots.",
+          "sourceID": "src_japanese_cuisine",
+          "confidenceBadge": "common",
+          "steps": [
+            {
+              "instruction": "Eat each piece as soon as the chef places it before you.",
+              "why": "Tempura's magic is in its fresh crispness. Even 30 seconds of waiting lets steam soften the batter."
+            },
+            {
+              "instruction": "Dip lightly in tentsuyu (dipping sauce) or use salt.",
+              "why": "The chef pairs specific salts with specific ingredients. Dipping too deeply drowns the delicate batter."
+            },
+            {
+              "instruction": "Start with lighter items (vegetables) and move to heavier ones (shrimp, fish).",
+              "why": "This order mirrors the chef's intentional progression from subtle to rich flavors."
+            }
+          ],
+          "doNot": "Don't pile tempura on rice immediately — at a counter restaurant, each piece is meant to be appreciated individually."
+        },
+        "story": {
+          "title": "The Story Behind Tempura",
+          "body": "Tempura was introduced to Japan by Portuguese missionaries and traders in the 16th century. The word likely derives from 'tempero' (seasoning) or 'têmporas' (Ember Days, when Catholics ate fish instead of meat). Japanese chefs transformed the heavy Portuguese fritter into something ethereally light — a gossamer batter that barely clings to the ingredient. The technique became so refined that tempura masters train for years just to perfect the oil temperature and batter consistency.",
+          "confidenceBadge": "common",
+          "symbolisms": [
+            {
+              "keyword": "Transformation",
+              "emoji": "✨",
+              "meaning": "Tempura embodies Japan's gift for cultural adaptation — taking a foreign concept and refining it into something distinctly Japanese and arguably superior.",
+              "sourceID": "src_japanese_cuisine"
+            },
+            {
+              "keyword": "Ephemerality",
+              "emoji": "🌸",
+              "meaning": "Perfect tempura exists for mere seconds before losing its crispness — a culinary expression of mono no aware, the beauty of impermanence.",
+              "sourceID": "src_washoku_guide"
+            }
+          ]
+        },
+        "tip": {
+          "title": "Tips for Your Visit",
+          "confidenceBadge": "varies",
+          "orderingTip": "At a counter tempura restaurant, the chef serves pieces one at a time. Eat and enjoy each piece before the next arrives.",
+          "flavorTwist": "Try tempura with just matcha salt — it brings out the natural sweetness of shrimp and vegetables without overpowering them.",
+          "phrases": [
+            {
+              "phrase": "Tenpura teishoku",
+              "meaning": "Tempura set meal"
+            },
+            {
+              "phrase": "Shio de onegaishimasu",
+              "meaning": "With salt, please"
+            }
+          ],
+          "nextTimeTip": "Visit during autumn for seasonal specialties like lotus root and matsutake mushroom tempura.",
+          "respectfulFallback": "Should I use the sauce or the salt for this piece?"
+        }
+      }
+    },
+    {
+      "id": "soba",
+      "displayName": "Soba",
+      "pronunciation": "そば (soh-bah)",
+      "emoji": "🍝",
+      "cards": {
+        "how": {
+          "title": "How to Eat Soba",
+          "culturalDisclaimer": "Cold soba (zaru soba) has a specific etiquette. Hot soba in broth is eaten more casually.",
+          "sourceID": "src_japanese_cuisine",
+          "confidenceBadge": "common",
+          "steps": [
+            {
+              "instruction": "For cold soba: pick up a small bundle of noodles with chopsticks.",
+              "why": "Taking too many noodles at once makes dipping difficult and messy."
+            },
+            {
+              "instruction": "Dip only the bottom third of the noodles into the tsuyu (dipping sauce).",
+              "why": "Soba has a delicate buckwheat flavor that full immersion would mask. The chef balances the sauce to complement, not overwhelm."
+            },
+            {
+              "instruction": "Slurp the noodles — just like ramen, it's expected and appreciated.",
+              "why": "Slurping cools the noodles and lets you taste the buckwheat aroma through both mouth and nose simultaneously."
+            },
+            {
+              "instruction": "At the end, pour the hot sobayu (cooking water) into your remaining tsuyu and drink it.",
+              "why": "Sobayu contains released nutrients and starch. Drinking it is both healthful and a way to honor every part of the meal."
+            }
+          ],
+          "doNot": "Don't cut soba noodles with your teeth — let them slide in naturally. In some traditions, long noodles symbolize longevity."
+        },
+        "story": {
+          "title": "The Story Behind Soba",
+          "body": "Buckwheat has been cultivated in Japan for over 9,000 years, but soba noodles as we know them emerged during the Edo period. Before that, buckwheat was eaten as porridge or dumplings. The art of cutting long, thin noodles transformed this humble grain into a refined craft. Master soba makers can feel the dough's readiness through their hands, and the best use stone-ground flour from specific mountain regions. Soba is deeply tied to transitions — eaten on New Year's Eve (toshikoshi soba) to cut away the old year's troubles.",
+          "confidenceBadge": "common",
+          "symbolisms": [
+            {
+              "keyword": "New Beginnings",
+              "emoji": "🌅",
+              "meaning": "Toshikoshi soba on New Year's Eve symbolizes cutting ties with the old year — soba noodles are easy to bite through, representing a clean break.",
+              "sourceID": "src_washoku_guide"
+            },
+            {
+              "keyword": "Endurance",
+              "emoji": "🏔️",
+              "meaning": "Buckwheat grows in harsh mountain conditions where other crops fail, making soba a symbol of resilience and perseverance.",
+              "sourceID": "src_japanese_cuisine"
+            }
+          ]
+        },
+        "tip": {
+          "title": "Tips for Your Visit",
+          "confidenceBadge": "common",
+          "orderingTip": "Many serious soba shops serve only soba and a few sides. If you see a line outside a tiny shop, that's usually a great sign.",
+          "flavorTwist": "Try 'juwari soba' (100% buckwheat) for the purest experience — it's more fragile but intensely nutty and aromatic.",
+          "phrases": [
+            {
+              "phrase": "Zaru soba kudasai",
+              "meaning": "Cold soba on a bamboo tray, please"
+            },
+            {
+              "phrase": "Sobayu wo kudasai",
+              "meaning": "May I have the cooking water?"
+            }
+          ],
+          "nextTimeTip": "Visit a soba-making workshop — many shops let you watch or even try making noodles yourself.",
+          "respectfulFallback": "How should I use this dipping sauce?"
+        }
+      }
+    },
+    {
+      "id": "matcha",
+      "displayName": "Matcha",
+      "pronunciation": "まっちゃ (mat-cha)",
+      "emoji": "🍵",
+      "cards": {
+        "how": {
+          "title": "How to Enjoy Matcha",
+          "culturalDisclaimer": "Formal tea ceremony (chanoyu) has strict rules, but casual matcha drinking is relaxed. These tips blend both.",
+          "sourceID": "src_washoku_guide",
+          "confidenceBadge": "varies",
+          "steps": [
+            {
+              "instruction": "Eat the wagashi (sweet) first, before drinking the tea.",
+              "why": "The sweetness prepares your palate for matcha's bitterness, creating a harmonious contrast."
+            },
+            {
+              "instruction": "Pick up the bowl with your right hand, then place it on your left palm.",
+              "why": "This two-handed hold shows respect for the tea and the person who prepared it."
+            },
+            {
+              "instruction": "Rotate the bowl clockwise about 90 degrees before drinking.",
+              "why": "This turns the bowl's decorative front away from you, showing humility and appreciation for the artisan's work."
+            },
+            {
+              "instruction": "Drink the tea in a few sips, then rotate back and set the bowl down.",
+              "why": "Finishing the tea shows respect to the host. Rotating back presents the front again."
+            }
+          ],
+          "doNot": "Don't blow on the tea to cool it — simply wait. In formal settings, the tea should be served at the right temperature already."
+        },
+        "story": {
+          "title": "The Story Behind Matcha",
+          "body": "Matcha traces its origins to China's Song Dynasty, where powdered tea was whisked in bowls. The monk Eisai brought this practice to Japan in 1191, along with Zen Buddhism. Over centuries, the ritual evolved into chanoyu — the Way of Tea — shaped by masters like Sen no Rikyu, who emphasized four principles: harmony (wa), respect (kei), purity (sei), and tranquility (jaku). Every element — the scroll on the wall, the flower arrangement, the choice of bowl — is carefully selected to create a moment of shared mindfulness.",
+          "confidenceBadge": "common",
+          "symbolisms": [
+            {
+              "keyword": "Harmony",
+              "emoji": "☯️",
+              "meaning": "Wa (和) in tea ceremony means creating unity between host and guest, the tea and the season, the simple and the refined.",
+              "sourceID": "src_washoku_guide"
+            },
+            {
+              "keyword": "Mindfulness",
+              "emoji": "🧘",
+              "meaning": "Tea ceremony embodies ichigo ichie (一期一会) — 'one time, one meeting.' Each gathering is unique and will never be replicated exactly.",
+              "sourceID": "src_washoku_guide"
+            },
+            {
+              "keyword": "Wabi-Sabi",
+              "emoji": "🍂",
+              "meaning": "Imperfect, handmade tea bowls are prized over perfect ones — reflecting the beauty found in impermanence and imperfection.",
+              "sourceID": "src_japanese_cuisine"
+            }
+          ]
+        },
+        "tip": {
+          "title": "Tips for Your Visit",
+          "confidenceBadge": "varies",
+          "orderingTip": "Many temples and gardens offer casual matcha experiences. Look for '抹茶' on signs. No reservation needed for most.",
+          "flavorTwist": "Try 'koicha' (thick matcha) if available — it's richer and sweeter than the usual 'usucha' (thin matcha), almost like drinking liquid jade.",
+          "phrases": [
+            {
+              "phrase": "Otemae chodai itashimasu",
+              "meaning": "Thank you for preparing this (formal)"
+            },
+            {
+              "phrase": "Okashi wo douzo",
+              "meaning": "Please have the sweet"
+            }
+          ],
+          "nextTimeTip": "Reserve a private tea ceremony experience — even a 30-minute session can be profoundly calming.",
+          "respectfulFallback": "Could you show me the proper way to hold the bowl?"
+        }
+      }
+    },
+    {
+      "id": "onigiri",
+      "displayName": "Onigiri",
+      "pronunciation": "おにぎり (oh-nee-gee-ree)",
+      "emoji": "🍙",
+      "cards": {
+        "how": {
+          "title": "How to Eat Onigiri",
+          "culturalDisclaimer": "Onigiri is casual comfort food — there's no formal etiquette, just enjoyment.",
+          "sourceID": "src_japanese_cuisine",
+          "confidenceBadge": "common",
+          "steps": [
+            {
+              "instruction": "Unwrap the packaging carefully — convenience store onigiri have a special wrapper.",
+              "why": "The wrapper keeps nori (seaweed) crisp by separating it from the rice until you eat it. Pull the numbered tabs in order."
+            },
+            {
+              "instruction": "Hold the onigiri with both hands and eat it like a sandwich.",
+              "why": "Onigiri is designed as portable, hand-held food. No chopsticks needed."
+            },
+            {
+              "instruction": "Enjoy the surprise filling in the center.",
+              "why": "Classic fillings like umeboshi (pickled plum) or salmon are hidden inside — the contrast between plain rice and savory filling is the joy."
+            }
+          ],
+          "doNot": "Don't squeeze too hard — the rice should be firm but not compressed. Good onigiri has air pockets that make each bite fluffy."
+        },
+        "story": {
+          "title": "The Story Behind Onigiri",
+          "body": "Onigiri is one of Japan's oldest foods, with rice ball remains found in archaeological sites dating back over 2,000 years. Samurai carried them as portable battlefield rations. Mothers pack them in bento boxes as edible love letters. The triangle shape is said to represent mountains — sacred in Shinto belief. Despite being 'just' a rice ball, onigiri is deeply woven into daily Japanese life. When disaster strikes, volunteers make thousands of onigiri to distribute — it's the ultimate comfort food.",
+          "confidenceBadge": "common",
+          "symbolisms": [
+            {
+              "keyword": "Comfort",
+              "emoji": "🤗",
+              "meaning": "The phrase 'omusubi' (another name for onigiri) literally means 'tying together' — it represents bonds between people, especially family.",
+              "sourceID": "src_japanese_cuisine"
+            },
+            {
+              "keyword": "Simplicity",
+              "emoji": "⛩️",
+              "meaning": "Onigiri embodies the Japanese aesthetic of finding perfection in simplicity. Just rice, salt, and a filling — yet endlessly satisfying.",
+              "sourceID": "src_washoku_guide"
+            }
+          ]
+        },
+        "tip": {
+          "title": "Tips for Your Visit",
+          "confidenceBadge": "common",
+          "orderingTip": "Convenience stores (konbini) like 7-Eleven, Lawson, and FamilyMart have amazing onigiri for ¥100–200. Look for the flavor label on the wrapper.",
+          "flavorTwist": "Try 'yaki onigiri' (grilled rice ball) — the crispy, soy-sauce-glazed exterior adds incredible depth to humble rice.",
+          "phrases": [
+            {
+              "phrase": "Onigiri hitotsu kudasai",
+              "meaning": "One rice ball, please"
+            },
+            {
+              "phrase": "Osusume wa nan desu ka",
+              "meaning": "What do you recommend?"
+            }
+          ],
+          "nextTimeTip": "Try making onigiri yourself — many cooking classes in Japan include this as a fun, beginner-friendly activity.",
+          "respectfulFallback": "Which filling is the most traditional?"
+        }
+      }
+    },
+    {
+      "id": "okonomiyaki",
+      "displayName": "Okonomiyaki",
+      "pronunciation": "お好み焼き (oh-koh-noh-mee-yah-kee)",
+      "emoji": "🥞",
+      "cards": {
+        "how": {
+          "title": "How to Eat Okonomiyaki",
+          "culturalDisclaimer": "Osaka and Hiroshima styles differ significantly. These tips cover general practices.",
+          "sourceID": "src_japanese_cuisine",
+          "confidenceBadge": "varies",
+          "steps": [
+            {
+              "instruction": "Use the metal spatula (hera/kote) to cut the okonomiyaki into bite-sized pieces on the griddle.",
+              "why": "In Osaka tradition, you eat directly from the hot plate. Cutting keeps pieces manageable."
+            },
+            {
+              "instruction": "Eat from the edges inward to keep the center hot.",
+              "why": "The griddle keeps your food warm. Starting from the outside ensures each bite stays at the right temperature."
+            },
+            {
+              "instruction": "Add toppings to your taste — mayo, sauce, bonito flakes, and aonori (seaweed).",
+              "why": "Okonomiyaki means 'grilled as you like it.' Customization is the whole point."
+            }
+          ],
+          "doNot": "If cooking it yourself at the table, don't press the pancake flat with the spatula — this squeezes out moisture and makes it dense."
+        },
+        "story": {
+          "title": "The Story Behind Okonomiyaki",
+          "body": "Okonomiyaki evolved from a simple wartime pancake made with whatever ingredients were available — 'okonomi' means 'as you like.' After WWII, Osaka and Hiroshima each developed distinct styles: Osaka mixes everything into the batter, while Hiroshima layers noodles, egg, and cabbage. This humble dish became a symbol of postwar ingenuity and communal dining. Families and friends gather around a hot griddle, cooking and eating together — blurring the line between kitchen and table.",
+          "confidenceBadge": "common",
+          "symbolisms": [
+            {
+              "keyword": "Community",
+              "emoji": "👨‍👩‍👧‍👦",
+              "meaning": "Cooking together at a shared griddle turns a meal into a social event. Okonomiyaki restaurants rarely have solo diners — it's designed for togetherness.",
+              "sourceID": "src_japanese_cuisine"
+            },
+            {
+              "keyword": "Resourcefulness",
+              "emoji": "♻️",
+              "meaning": "Born from scarcity, okonomiyaki celebrates the art of making something delicious from whatever you have. It's a testament to creative resilience.",
+              "sourceID": "src_maff"
+            }
+          ]
+        },
+        "tip": {
+          "title": "Tips for Your Visit",
+          "confidenceBadge": "varies",
+          "orderingTip": "In Osaka, look for 'jibun de yaku' (cook it yourself) restaurants for the interactive experience. In Hiroshima, the chef prepares it for you.",
+          "flavorTwist": "Try 'modanyaki' — okonomiyaki with yakisoba noodles mixed in. The combination of crispy batter and chewy noodles is next-level.",
+          "phrases": [
+            {
+              "phrase": "Buta-tama hitotsu",
+              "meaning": "One pork and egg okonomiyaki, please"
+            },
+            {
+              "phrase": "Mayonneezu oome de",
+              "meaning": "Extra mayonnaise, please"
+            }
+          ],
+          "nextTimeTip": "Try comparing Osaka-style and Hiroshima-style side by side — they're almost different dishes!",
+          "respectfulFallback": "Is this the kind I cook myself?"
+        }
+      }
+    },
+    {
+      "id": "kaiseki",
+      "displayName": "Kaiseki",
+      "pronunciation": "かいせき (kai-seh-kee)",
+      "emoji": "🍱",
+      "cards": {
+        "how": {
+          "title": "How to Experience Kaiseki",
+          "culturalDisclaimer": "Kaiseki is Japan's most formal dining. The etiquette below is typical, but each restaurant may have its own customs.",
+          "sourceID": "src_washoku_guide",
+          "confidenceBadge": "common",
+          "steps": [
+            {
+              "instruction": "Appreciate the presentation before eating — notice the seasonal plate, garnishes, and arrangement.",
+              "why": "Kaiseki is visual art. The chef selects plates and decorations to reflect the season. A moment of appreciation honors this artistry."
+            },
+            {
+              "instruction": "Eat each course in the order served, finishing before the next arrives.",
+              "why": "The sequence is carefully designed to build flavors — light to rich, cold to hot. Skipping disrupts the chef's narrative."
+            },
+            {
+              "instruction": "Lift small plates and bowls close to you when eating.",
+              "why": "In Japanese dining, bringing the dish closer (rather than leaning over) is considered elegant and prevents spills."
+            },
+            {
+              "instruction": "Replace lids on bowls after finishing each course.",
+              "why": "This signals to the server that you are done and maintains the aesthetic harmony of the table."
+            }
+          ],
+          "doNot": "Don't ask for soy sauce or additional seasoning — every dish is precisely seasoned by the chef. Adding condiments implies the food is lacking."
+        },
+        "story": {
+          "title": "The Story Behind Kaiseki",
+          "body": "Kaiseki has two origins with the same pronunciation: 'kaiseki' (懐石) from Zen Buddhist tea ceremonies, where a simple meal preceded tea; and 'kaiseki' (会席) meaning a gathering feast. Over time they merged into today's multi-course haute cuisine. Each dish represents a season — spring might bring bamboo shoots and cherry blossoms. The philosophy is 'less is more': small portions, intense natural flavors, and presentation that turns dining into meditation. UNESCO recognized washoku (including kaiseki traditions) as an Intangible Cultural Heritage in 2013.",
+          "confidenceBadge": "common",
+          "symbolisms": [
+            {
+              "keyword": "Seasons",
+              "emoji": "🍁",
+              "meaning": "Kaiseki is inseparable from nature's calendar. Ingredients, plates, even the scroll in the room change with the season — reminding diners of time's passage.",
+              "sourceID": "src_washoku_guide"
+            },
+            {
+              "keyword": "Omotenashi",
+              "emoji": "🙇",
+              "meaning": "The concept of selfless hospitality — the chef and staff anticipate your needs before you express them, creating an almost telepathic service experience.",
+              "sourceID": "src_unesco"
+            },
+            {
+              "keyword": "Balance",
+              "emoji": "⚖️",
+              "meaning": "Kaiseki balances five tastes (sweet, sour, salty, bitter, umami), five colors, and five cooking methods in every meal — reflecting cosmic harmony.",
+              "sourceID": "src_maff"
+            }
+          ]
+        },
+        "tip": {
+          "title": "Tips for Your Visit",
+          "confidenceBadge": "varies",
+          "orderingTip": "Reserve well in advance — top kaiseki restaurants have weeks-long waiting lists. Many ryokan (traditional inns) include kaiseki dinner with your stay.",
+          "flavorTwist": "Pay special attention to the 'hassun' course — it's a seasonal platter that showcases the chef's creativity and the essence of the current season.",
+          "phrases": [
+            {
+              "phrase": "Itadakimasu",
+              "meaning": "I humbly receive (said before eating)"
+            },
+            {
+              "phrase": "Gochisousama deshita",
+              "meaning": "Thank you for the meal (said after)"
+            }
+          ],
+          "nextTimeTip": "Visit during spring or autumn — the seasonal ingredients and presentation reach their peak during these transitions.",
+          "respectfulFallback": "Please guide me through the courses."
+        }
+      }
+    },
+    {
+      "id": "sukiyaki",
+      "displayName": "Sukiyaki",
+      "pronunciation": "すきやき (soo-kee-yah-kee)",
+      "emoji": "🍲",
+      "cards": {
+        "how": {
+          "title": "How to Eat Sukiyaki",
+          "culturalDisclaimer": "Kansai (Osaka/Kyoto) and Kanto (Tokyo) styles differ slightly in cooking order, but the eating method is similar.",
+          "sourceID": "src_meat_history",
+          "confidenceBadge": "common",
+          "steps": [
+            {
+              "instruction": "Beat the raw egg in your small bowl before taking meat from the pot.",
+              "why": "The raw egg cools the piping-hot meat so it doesn't burn your mouth, while adding a rich, creamy coating that balances the strong sweet-soy broth."
+            },
+            {
+              "instruction": "Dip the cooked meat and vegetables into the beaten egg and eat.",
+              "why": "Japan has strict safety standards for eating raw eggs (tamago kake gohan, etc.). It’s a signature part of the sukiyaki experience."
+            },
+            {
+              "instruction": "Don't cook the shirataki (clear noodles) right next to the beef.",
+              "why": "Calcium in the noodles can make the beef slightly tougher. Keep them on opposite sides of the pot."
+            }
+          ],
+          "doNot": "Don't drink the sukiyaki broth (warishita). Unlike ramen or nabe soups, it's a cooking liquid and is much too salty and sweet to drink."
+        },
+        "story": {
+          "title": "The Story Behind Sukiyaki",
+          "body": "For centuries, deeply ingrained Buddhist beliefs in Japan meant eating the meat of four-legged animals was largely banned. This changed dramatically in the late 19th century during the Meiji Restoration, when the Emperor publicly ate beef to encourage Westernization. Sukiyaki was born as a way to make unfamiliar beef palatable to Japanese tastes by cooking it in familiar soy sauce and sugar. Eating 'gyu-nabe' (beef pot) became the ultimate symbol of 'Bunmei Kaika' — civilization and enlightenment.",
+          "confidenceBadge": "common",
+          "symbolisms": [
+            {
+              "keyword": "Enlightenment",
+              "emoji": "💡",
+              "meaning": "In the Meiji period, eating sukiyaki was seen as a marker of a modern, civilized person who embraced Japan's new era.",
+              "sourceID": "src_meat_history"
+            },
+            {
+              "keyword": "Harmony",
+              "emoji": "🔄",
+              "meaning": "Sukiyaki harmoniously blends a foreign ingredient (beef) with traditional Japanese seasonings (soy sauce, mirin, sake).",
+              "sourceID": "src_japanese_cuisine"
+            }
+          ]
+        },
+        "tip": {
+          "title": "Tips for Your Visit",
+          "confidenceBadge": "varies",
+          "orderingTip": "At traditional restaurants, a server (nakai-san) will often cook the first batch for you in your room to show you the perfect timing.",
+          "flavorTwist": "If you don't like raw egg, you can totally skip it! Just eat it straight from the pot.",
+          "phrases": [
+            {
+              "phrase": "Tamago no okawari onegaishimasu",
+              "meaning": "Could I have another egg, please?"
+            },
+            {
+              "phrase": "Shime wa udon de",
+              "meaning": "I'll finish the meal with udon noodles"
+            }
+          ],
+          "nextTimeTip": "Try the 'shime' (finishing course) by adding udon noodles to the leftover flavorful broth.",
+          "respectfulFallback": "Could you show me how to cook the first piece?"
+        }
+      }
+    },
+    {
+      "id": "shabushabu",
+      "displayName": "Shabu-shabu",
+      "pronunciation": "しゃぶしゃぶ (shah-boo-shah-boo)",
+      "emoji": "🥢",
+      "cards": {
+        "how": {
+          "title": "How to Eat Shabu-shabu",
+          "culturalDisclaimer": "This is a communal dining experience. Enjoying the meal together is the most important etiquette.",
+          "sourceID": "src_japanese_cuisine",
+          "confidenceBadge": "common",
+          "steps": [
+            {
+              "instruction": "Swish a thin slice of meat back and forth in the hot broth a few times.",
+              "why": "The dish gets its name from 'shabu-shabu', the onomatopoeic sound of meat swishing in water. It only takes a few seconds to cook."
+            },
+            {
+              "instruction": "Don't let the meat go! Hold it with your chopsticks while cooking.",
+              "why": "If you drop thin slices of beef in the boiling broth and leave them, they overcook quickly and become tough."
+            },
+            {
+              "instruction": "Skim the foam (aku) off the top of the broth occasionally.",
+              "why": "As meat cooks, impurities create foam. Removing it keeps the broth clear and prevents a bitter taste from clinging to the next meat."
+            }
+          ],
+          "doNot": "Don't put all the meat in at once. Shabu-shabu is about cooking and eating piece by piece at a slow, enjoyable pace."
+        },
+        "story": {
+          "title": "The Story Behind Shabu-shabu",
+          "body": "Shabu-shabu is relatively modern, originating in a restaurant in Osaka in 1952. It was inspired by a Chinese dish called 'shuan yangrou' (instant-boiled mutton), but adapted for Japanese preferences using thinly sliced beef and milder kelp broth (kombu dashi). Unlike sukiyaki which is rich and sweet, shabu-shabu is focused on extracting excess fat from the meat through boiling, making it a very healthy, light meal. It represents the Japanese love of extracting the pure, unadulterated flavor of high-quality ingredients.",
+          "confidenceBadge": "common",
+          "symbolisms": [
+            {
+              "keyword": "Communal Dining",
+              "emoji": "🤝",
+              "meaning": "Gathering around a single pot and watching each other cook builds social bonds. It's an intimate act of sharing.",
+              "sourceID": "src_japanese_cuisine"
+            },
+            {
+              "keyword": "Purity",
+              "emoji": "💧",
+              "meaning": "Cooking in clear kelp broth washes away fat and impurities, leaving only the pure essence of the meat.",
+              "sourceID": "src_washoku_guide"
+            }
+          ]
+        },
+        "tip": {
+          "title": "Tips for Your Visit",
+          "confidenceBadge": "common",
+          "orderingTip": "You usually get two dipping sauces: Ponzu (citrus-soy, tart) and Goma-dare (sesame, creamy).",
+          "flavorTwist": "Use Ponzu for vegetables and lighter meats, and the rich Goma sauce for beef or pork.",
+          "phrases": [
+            {
+              "phrase": "Aku-tori wo kudasai",
+              "meaning": "Could I have a skimmer (for the foam)?"
+            },
+            {
+              "phrase": "Goma-dare no okawari",
+              "meaning": "More sesame sauce, please"
+            }
+          ],
+          "nextTimeTip": "Look for restaurants offering 'Kurobuta' (Berkshire pork) shabu-shabu—pork is incredibly tender and sweet when cooked this way.",
+          "respectfulFallback": "Is this meat cooked enough?"
+        }
+      }
+    },
+    {
+      "id": "tonkatsu",
+      "displayName": "Tonkatsu",
+      "pronunciation": "とんかつ (ton-kaht-soo)",
+      "emoji": "🥩",
+      "cards": {
+        "how": {
+          "title": "How to Eat Tonkatsu",
+          "culturalDisclaimer": "Casual set-meal (teishoku) dining. The rules are very relaxed.",
+          "sourceID": "src_meat_history",
+          "confidenceBadge": "common",
+          "steps": [
+            {
+              "instruction": "Try the first piece with just a pinch of salt if it's available.",
+              "why": "Salt brings out the natural sweetness of the high-quality pork fat, whereas thick sauce can mask it."
+            },
+            {
+              "instruction": "Grind the sesame seeds (goma) in the small bowl yourself, then pour the thick sauce into it.",
+              "why": "Freshly ground sesame releases aromatic oils. Mixing the sweet, tangy sauce into it creates a deeply flavorful dip."
+            },
+            {
+              "instruction": "Eat the raw shredded cabbage with the tonkatsu.",
+              "why": "The crisp cabbage contains Vitamin U, which theoretically helps digestion. It perfectly cuts through the heavy, fried pork."
+            }
+          ],
+          "doNot": "Don't pour the sauce over the entire cutlet if you want to keep it crispy. Dip individual pieces into the sauce bowl instead."
+        },
+        "story": {
+          "title": "The Story Behind Tonkatsu",
+          "body": "Tonkatsu is the ultimate 'Yoshoku' (Western-influenced Japanese food). In the late 19th century, a Tokyo restaurant served a French breaded veal cutlet ('côtelette'). Over time, chefs swapped veal for cheaper pork, used light and airy panko breadcrumbs instead of fine European crumbs, and deep-fried it like tempura rather than pan-frying it. Finally, they pre-sliced it so it could be eaten with chopsticks instead of a knife and fork. It is a masterpiece of cultural adaptation.",
+          "confidenceBadge": "common",
+          "symbolisms": [
+            {
+              "keyword": "Victory",
+              "emoji": "🏆",
+              "meaning": "Because 'katsu' means 'to win' in Japanese, tonkatsu is traditionally eaten by students before exams or athletes before big games.",
+              "sourceID": "src_meat_history"
+            },
+            {
+              "keyword": "Adaptation",
+              "emoji": "🧩",
+              "meaning": "It shows how Japan internalizes foreign ideas, meticulously improving the texture and eating experience to suit local habits.",
+              "sourceID": "src_japanese_cuisine"
+            }
+          ]
+        },
+        "tip": {
+          "title": "Tips for Your Visit",
+          "confidenceBadge": "varies",
+          "orderingTip": "You must choose between 'Rosu' (loin, fatter and juicier) and 'Hire' (filet, leaner and very tender).",
+          "flavorTwist": "Add a tiny dab of yellow mustard (karashi) to the side of the cutlet before dipping. It adds a sharp, sinus-clearing kick.",
+          "phrases": [
+            {
+              "phrase": "Kyabetsu no okawari kudasai",
+              "meaning": "More cabbage, please (often free refills!)"
+            },
+            {
+              "phrase": "Rosu-katsu teishoku",
+              "meaning": "Pork loin set meal"
+            }
+          ],
+          "nextTimeTip": "Try 'Katsudon' at a casual shop—it's tonkatsu simmered with onions and egg, served over a bowl of rice.",
+          "respectfulFallback": "Do you recommend Rosu or Hire today?"
+        }
+      }
+    },
+    {
+      "id": "unagi",
+      "displayName": "Unagi",
+      "pronunciation": "うなぎ (oo-nah-gee)",
+      "emoji": "🍱",
+      "cards": {
+        "how": {
+          "title": "How to Eat Unagi",
+          "culturalDisclaimer": "Unagi preparation (Kanto vs. Kansai style) differs greatly, but the way you eat it is the same.",
+          "sourceID": "src_washoku_guide",
+          "confidenceBadge": "common",
+          "steps": [
+            {
+              "instruction": "Sprinkle a little bit of Sansho (Japanese pepper) over the eel.",
+              "why": "The citrusy, numbing spice of sansho cuts the richness of the eel fat and masks any muddy aroma."
+            },
+            {
+              "instruction": "Eat the eel and the rice together in one bite.",
+              "why": "The sweet, savory soy glaze (tare) soaks into the rice, creating a unified flavor that is better than the eel alone."
+            },
+            {
+              "instruction": "If served as 'Hitsumabushi', divide it into four portions.",
+              "why": "Eat the first part plain, the second with condiments (wasabi/green onions), the third by pouring tea/broth over it, and the last part your favorite way."
+            }
+          ],
+          "doNot": "Don't use too much sansho pepper! It has a very strong numbing effect (similar to Sichuan peppercorns) and can overpower the delicate eel."
+        },
+        "story": {
+          "title": "The Story Behind Unagi",
+          "body": "Eel has been eaten in Japan for thousands of years, but the modern 'kabayaki' style (skewered, broiled, glazed) perfected during the Edo period. Interestingly, there's a historic split: in Tokyo (Kanto), the eel is slit down the back, steamed, then grilled, making it incredibly tender. In Osaka (Kansai), it is slit down the belly and grilled directly, resulting in a crispier texture. The Tokyo back-slit originated because Edo was a samurai capital, and slitting the belly resembled 'seppuku' (ritual suicide), which was considered bad luck.",
+          "confidenceBadge": "common",
+          "symbolisms": [
+            {
+              "keyword": "Stamina",
+              "emoji": "💪",
+              "meaning": "Unagi is famously eaten during the hottest days of summer (Doyo no Ushi no Hi) because it is believed to provide stamina to beat the heat.",
+              "sourceID": "src_washoku_guide"
+            },
+            {
+              "keyword": "Patience",
+              "emoji": "⏳",
+              "meaning": "An old chef saying goes: '3 years to learn skewering, 8 years for slitting, a lifetime for grilling.' Unagi demands extreme mastery.",
+              "sourceID": "src_japanese_cuisine"
+            }
+          ]
+        },
+        "tip": {
+          "title": "Tips for Your Visit",
+          "confidenceBadge": "varies",
+          "orderingTip": "Restaurants usually serve 'Unadon' (in a round bowl) or 'Unaju' (in a lacquered rectangular box). Unaju is generally more premium with more eel.",
+          "flavorTwist": "Try 'Shirayaki' (grilled without the sweet sauce, just salt) if you want to taste the pure, unadulterated flavor of the eel. Dip it in soy sauce and wasabi.",
+          "phrases": [
+            {
+              "phrase": "Unaju wo hitotsu",
+              "meaning": "One unaju (eel box), please"
+            },
+            {
+              "phrase": "Kimo-sui tsuki de",
+              "meaning": "With eel liver soup, please"
+            }
+          ],
+          "nextTimeTip": "Look for a specialty shop serving Nagoya-style 'Hitsumabushi' for a fun, interactive three-step eating experience.",
+          "respectfulFallback": "Should I add the sansho pepper before eating?"
+        }
+      }
+    },
+    {
+      "id": "yakitori",
+      "displayName": "Yakitori",
+      "pronunciation": "やきとり (yah-kee-toh-ree)",
+      "emoji": "🍢",
+      "cards": {
+        "how": {
+          "title": "How to Eat Yakitori",
+          "culturalDisclaimer": "Yakitori is deeply casual. These are tips to enjoy it at its absolute best.",
+          "sourceID": "src_yakitori_culture",
+          "confidenceBadge": "common",
+          "steps": [
+            {
+              "instruction": "Bite the meat directly off the skewer.",
+              "why": "Using chopsticks to pull the meat off the skewer cooling it down and letting the delicious juices escape. The chef grilled it on the stick for a reason!"
+            },
+            {
+              "instruction": "Eat it immediately while it's hot.",
+              "why": "Chicken fat solidifies quickly. Yakitori is best eaten within seconds of leaving the charcoal grill."
+            },
+            {
+              "instruction": "Place your empty bamboo skewers in the wooden cup provided on the table.",
+              "why": "The cup (kushi-ire) keeps the table clean and helps the staff safely clear plates and count your order."
+            }
+          ],
+          "doNot": "Don't dunk the skewer into the communal sauce jar if you've already taken a bite! Most shops brush the sauce on for you anyway."
+        },
+        "story": {
+          "title": "The Story Behind Yakitori",
+          "body": "While eating fowl is ancient in Japan, modern yakitori stalls flourished after WWII as a cheap, protein-dense street food for working-class citizens. The genius of yakitori is its nose-to-tail philosophy (Mottainai). Everything is used, creating totally different textures and flavors: 'Momo' (juicy thigh), 'Kawa' (crispy skin), 'Tsukune' (meatballs), 'Sunagimo' (crunchy gizzard), and 'Hatsu' (iron-rich heart). It elevated peasant food to a culinary art solely through butchery skills and the mastery of Binchotan (smokeless white charcoal).",
+          "confidenceBadge": "common",
+          "symbolisms": [
+            {
+              "keyword": "Mottainai",
+              "emoji": "♻️",
+              "meaning": "Yakitori exemplifies the Japanese belief of 'what a waste', respecting the animal by utilizing every single part of the chicken deliciously.",
+              "sourceID": "src_yakitori_culture"
+            },
+            {
+              "keyword": "Relaxation",
+              "emoji": "🍻",
+              "meaning": "The smoke of a yakitori shop signals the end of the workday. It is the quintessential food of 'salarymen' unwinding over a beer.",
+              "sourceID": "src_yakitori_culture"
+            }
+          ]
+        },
+        "tip": {
+          "title": "Tips for Your Visit",
+          "confidenceBadge": "common",
+          "orderingTip": "You must choose between 'Shio' (salt, highlights the meat) and 'Tare' (sweet soy glaze, rich and caramelized). Generally, order innards with Tare, and wings/breast with Shio.",
+          "flavorTwist": "Sprinkle 'Shichimi' (seven-spice blend) over your skewers for a sharp, citrusy heat.",
+          "phrases": [
+            {
+              "phrase": "Omakase de jyu-ppon",
+              "meaning": "10 skewers, chef's choice"
+            },
+            {
+              "phrase": "Kore wa shio de, kore wa tare de",
+              "meaning": "This one with salt, this one with sauce"
+            }
+          ],
+          "nextTimeTip": "Try an innard cut like 'Hatsu' (heart). It's surprisingly mild, tender, and intensely flavorful.",
+          "respectfulFallback": "Do you recommend this with salt (shio) or sauce (tare)?"
+        }
+      }
+    },
+    {
+      "id": "udon",
+      "displayName": "Udon",
+      "pronunciation": "うどん (oo-dohn)",
+      "emoji": "🍜",
+      "cards": {
+        "how": {
+          "title": "How to Eat Udon",
+          "culturalDisclaimer": "Casual dining. Slurping is heavily encouraged in Japan.",
+          "sourceID": "src_japanese_cuisine",
+          "confidenceBadge": "common",
+          "steps": [
+            {
+              "instruction": "Slurp the thick noodles with gusto.",
+              "why": "Slurping brings air into the mouth, which enhances the aroma of the subtle dashi (kelp and bonito broth) and cools the hot noodles."
+            },
+            {
+              "instruction": "Bite through the noodles while slurping if they are too long.",
+              "why": "Udon can be very thick and heavy. It's perfectly fine to bite them off rather than trying to inhale the entire strand at once."
+            },
+            {
+              "instruction": "Appreciate the 'Koshi' (texture) as you chew.",
+              "why": "Good udon shouldn't just be soft; it should have a firm, bouncy, slightly chewy resistance called 'koshi', which acts as the mark of a master noodle maker."
+            }
+          ],
+          "doNot": "Don't let the noodles sit in the hot soup for too long. They absorb water quickly, meaning they will swell up and lose their vital chewy texture."
+        },
+        "story": {
+          "title": "The Story Behind Udon",
+          "body": "Udon is the thickest of Japan's noodles, made simply from wheat flour, water, and salt. While ramen and soba often focus on complex broths or pure grain aromas, udon is obsessed with texture. The kneading process is physically demanding; in Sanuki (Kagawa Prefecture), the undisputed capital of udon, noodle makers traditionally step on the dough with their feet (covered in plastic) to develop the extreme gluten networks required for the perfect bouncy 'koshi'. It is the ultimate fast, cheap, and deeply comforting soul food.",
+          "confidenceBadge": "common",
+          "symbolisms": [
+            {
+              "keyword": "Soul Food",
+              "emoji": "🌾",
+              "meaning": "In Kagawa, udon isn't just lunch—it's breakfast and a way of life, representing regional pride and the power of simple ingredients.",
+              "sourceID": "src_japanese_cuisine"
+            },
+            {
+              "keyword": "Longevity",
+              "emoji": "〰️",
+              "meaning": "Like all long noodles in Japan, the continuous strands of udon represent a wish for a long and continuous life.",
+              "sourceID": "src_washoku_guide"
+            }
+          ]
+        },
+        "tip": {
+          "title": "Tips for Your Visit",
+          "confidenceBadge": "common",
+          "orderingTip": "At self-service udon shops, grab a tray, order your base udon (hot/cold), slide down the line to add tempura toppings, and pay at the end.",
+          "flavorTwist": "Try 'Kama-tama' udon—noodles pulled straight from the boiling pot, mixed immediately with a raw egg and soy sauce. It's like Japanese carbonara.",
+          "phrases": [
+            {
+              "phrase": "Bukkake udon, tsumetai no de",
+              "meaning": "Cold udon with concentrated broth poured over, please"
+            },
+            {
+              "phrase": "Negi wo oo-me de",
+              "meaning": "Extra green onions, please"
+            }
+          ],
+          "nextTimeTip": "Look for a Sanuki Udon specialized shop and try the noodles cold ('Zaru' or 'Bukkake') to feel the strongest, chewiest texture.",
+          "respectfulFallback": "Is this dish served hot or cold?"
+        }
+      }
+    },
+    {
+      "id": "wagashi",
+      "displayName": "Wagashi",
+      "pronunciation": "わがし (wah-gah-shee)",
+      "emoji": "🍡",
+      "cards": {
+        "how": {
+          "title": "How to Eat Wagashi",
+          "culturalDisclaimer": "Usually served alongside tea in formal settings, though casual sweets can be eaten anytime.",
+          "sourceID": "src_wagashi_art",
+          "confidenceBadge": "common",
+          "steps": [
+            {
+              "instruction": "If served with a kuromoji (wooden pick), use it to cut the sweet into 3 or 4 bite-sized pieces.",
+              "why": "Biting directly into a delicate, artistic sweet (namagashi) is considered messy. Cutting it allows you to see the beautiful inner bean paste layers."
+            },
+            {
+              "instruction": "Eat the sweet before taking a sip of the bitter matcha tea.",
+              "why": "Wagashi have very low fat content; their purpose is to leave a lingering, elegant sweetness on your tongue that perfectly balances the astringency of the tea."
+            },
+            {
+              "instruction": "Take a moment to look at the sweet and appreciate its shape and color.",
+              "why": "Wagashi are edible poems. They are crafted to evoke a specific season, flower, or landscape. Eating them without looking defeats the purpose."
+            }
+          ],
+          "doNot": "Don't expect the rich, buttery sweetness of Western desserts. Wagashi rely almost entirely on plant-based ingredients like azuki beans and rice, representing subtle, delicate flavors."
+        },
+        "story": {
+          "title": "The Story Behind Wagashi",
+          "body": "Wagashi translates simply to 'Japanese sweets.' Before sugar became widely available in the 16th century, wagashi were made from fruits and nuts. As the tea ceremony evolved in Kyoto, so did the sweets served with it. Master confectioners developed 'Namagashi' (raw sweets) that act as seasonal markers. Because Japan recognizes not just 4, but 72 micro-seasons, a wagashi shop's lineup changes constantly. A pink cherry blossom sweet appears slightly before spring, acting as a herald of the season to come.",
+          "confidenceBadge": "common",
+          "symbolisms": [
+            {
+              "keyword": "Seasons",
+              "emoji": "🌸",
+              "meaning": "Wagashi are designed to reflect nature's fleeting moments—a frosty leaf in winter or a blooming plum in early spring.",
+              "sourceID": "src_wagashi_art"
+            },
+            {
+              "keyword": "Five Senses",
+              "emoji": "🧠",
+              "meaning": "They appeal to sight (shape), taste, touch (texture), smell, and hearing (the poetic name given to the sweet by the chef).",
+              "sourceID": "src_wagashi_art"
+            }
+          ]
+        },
+        "tip": {
+          "title": "Tips for Your Visit",
+          "confidenceBadge": "varies",
+          "orderingTip": "Wagashi shops often have a showcase. Just point to the most beautiful one! Ask for 'Namagashi' for the soft, artistic style.",
+          "flavorTwist": "Don't just eat the sweets—always pair them with green tea. They are literally half of a complementary pair, designed to be enjoyed together.",
+          "phrases": [
+            {
+              "phrase": "Kore wa nan no hana desu ka",
+              "meaning": "What flower does this represent?"
+            },
+            {
+              "phrase": "Matcha to setto de kudasai",
+              "meaning": "With a matcha tea set, please"
+            }
+          ],
+          "nextTimeTip": "Try sitting at a traditional tea house in a Japanese garden to eat Wagashi while looking at the scenery it is imitating.",
+          "respectfulFallback": "Which sweet is the most seasonal right now?"
+        }
+      }
+    }
+  ]
+}

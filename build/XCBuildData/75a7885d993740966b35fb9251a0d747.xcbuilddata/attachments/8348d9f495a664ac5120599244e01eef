@@ -1,0 +1,409 @@
+{
+  "" : {
+    "diagnostics" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/WashokuLens-primary.dia",
+    "emit-module-dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/WashokuLens-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/WashokuLens-primary-emit-module.dia",
+    "pch" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/WashokuLens-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/WashokuLens-primary.swiftdeps"
+  },
+  "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/GeneratedAssetSymbols~partial.swiftmodule"
+  },
+  "/Users/murakamimaxi/Desktop/コード/washokulens_app/WashokuLensAppCore/App/AppState.swift" : {
+    "const-values" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/AppState.swiftconstvalues",
+    "dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/AppState.d",
+    "diagnostics" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/AppState.dia",
+    "index-unit-output-path" : "/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/AppState.o",
+    "llvm-bc" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/AppState.bc",
+    "object" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/AppState.o",
+    "swift-dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/AppState.swiftdeps",
+    "swiftmodule" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/AppState~partial.swiftmodule"
+  },
+  "/Users/murakamimaxi/Desktop/コード/washokulens_app/WashokuLensAppCore/App/Constants.swift" : {
+    "const-values" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/Constants.swiftconstvalues",
+    "dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/Constants.d",
+    "diagnostics" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/Constants.dia",
+    "index-unit-output-path" : "/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/Constants.o",
+    "llvm-bc" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/Constants.bc",
+    "object" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/Constants.o",
+    "swift-dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/Constants.swiftdeps",
+    "swiftmodule" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/Constants~partial.swiftmodule"
+  },
+  "/Users/murakamimaxi/Desktop/コード/washokulens_app/WashokuLensAppCore/App/Router.swift" : {
+    "const-values" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/Router.swiftconstvalues",
+    "dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/Router.d",
+    "diagnostics" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/Router.dia",
+    "index-unit-output-path" : "/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/Router.o",
+    "llvm-bc" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/Router.bc",
+    "object" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/Router.o",
+    "swift-dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/Router.swiftdeps",
+    "swiftmodule" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/Router~partial.swiftmodule"
+  },
+  "/Users/murakamimaxi/Desktop/コード/washokulens_app/WashokuLensAppCore/Data/DataService.swift" : {
+    "const-values" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/DataService.swiftconstvalues",
+    "dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/DataService.d",
+    "diagnostics" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/DataService.dia",
+    "index-unit-output-path" : "/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/DataService.o",
+    "llvm-bc" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/DataService.bc",
+    "object" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/DataService.o",
+    "swift-dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/DataService.swiftdeps",
+    "swiftmodule" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/DataService~partial.swiftmodule"
+  },
+  "/Users/murakamimaxi/Desktop/コード/washokulens_app/WashokuLensAppCore/Data/Models/ConfidenceLevel.swift" : {
+    "const-values" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/ConfidenceLevel.swiftconstvalues",
+    "dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/ConfidenceLevel.d",
+    "diagnostics" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/ConfidenceLevel.dia",
+    "index-unit-output-path" : "/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/ConfidenceLevel.o",
+    "llvm-bc" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/ConfidenceLevel.bc",
+    "object" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/ConfidenceLevel.o",
+    "swift-dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/ConfidenceLevel.swiftdeps",
+    "swiftmodule" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/ConfidenceLevel~partial.swiftmodule"
+  },
+  "/Users/murakamimaxi/Desktop/コード/washokulens_app/WashokuLensAppCore/Data/Models/CulturalConfidence.swift" : {
+    "const-values" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/CulturalConfidence.swiftconstvalues",
+    "dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/CulturalConfidence.d",
+    "diagnostics" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/CulturalConfidence.dia",
+    "index-unit-output-path" : "/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/CulturalConfidence.o",
+    "llvm-bc" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/CulturalConfidence.bc",
+    "object" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/CulturalConfidence.o",
+    "swift-dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/CulturalConfidence.swiftdeps",
+    "swiftmodule" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/CulturalConfidence~partial.swiftmodule"
+  },
+  "/Users/murakamimaxi/Desktop/コード/washokulens_app/WashokuLensAppCore/Data/Models/DemoStep.swift" : {
+    "const-values" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/DemoStep.swiftconstvalues",
+    "dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/DemoStep.d",
+    "diagnostics" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/DemoStep.dia",
+    "index-unit-output-path" : "/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/DemoStep.o",
+    "llvm-bc" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/DemoStep.bc",
+    "object" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/DemoStep.o",
+    "swift-dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/DemoStep.swiftdeps",
+    "swiftmodule" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/DemoStep~partial.swiftmodule"
+  },
+  "/Users/murakamimaxi/Desktop/コード/washokulens_app/WashokuLensAppCore/Data/Models/EmpathyAction.swift" : {
+    "const-values" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/EmpathyAction.swiftconstvalues",
+    "dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/EmpathyAction.d",
+    "diagnostics" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/EmpathyAction.dia",
+    "index-unit-output-path" : "/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/EmpathyAction.o",
+    "llvm-bc" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/EmpathyAction.bc",
+    "object" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/EmpathyAction.o",
+    "swift-dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/EmpathyAction.swiftdeps",
+    "swiftmodule" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/EmpathyAction~partial.swiftmodule"
+  },
+  "/Users/murakamimaxi/Desktop/コード/washokulens_app/WashokuLensAppCore/Data/Models/WashokuCategory.swift" : {
+    "const-values" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/WashokuCategory.swiftconstvalues",
+    "dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/WashokuCategory.d",
+    "diagnostics" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/WashokuCategory.dia",
+    "index-unit-output-path" : "/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/WashokuCategory.o",
+    "llvm-bc" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/WashokuCategory.bc",
+    "object" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/WashokuCategory.o",
+    "swift-dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/WashokuCategory.swiftdeps",
+    "swiftmodule" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/WashokuCategory~partial.swiftmodule"
+  },
+  "/Users/murakamimaxi/Desktop/コード/washokulens_app/WashokuLensAppCore/Features/ImageClassifier.swift" : {
+    "const-values" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/ImageClassifier.swiftconstvalues",
+    "dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/ImageClassifier.d",
+    "diagnostics" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/ImageClassifier.dia",
+    "index-unit-output-path" : "/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/ImageClassifier.o",
+    "llvm-bc" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/ImageClassifier.bc",
+    "object" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/ImageClassifier.o",
+    "swift-dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/ImageClassifier.swiftdeps",
+    "swiftmodule" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/ImageClassifier~partial.swiftmodule"
+  },
+  "/Users/murakamimaxi/Desktop/コード/washokulens_app/WashokuLensAppCore/Features/SaliencyEngine.swift" : {
+    "const-values" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/SaliencyEngine.swiftconstvalues",
+    "dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/SaliencyEngine.d",
+    "diagnostics" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/SaliencyEngine.dia",
+    "index-unit-output-path" : "/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/SaliencyEngine.o",
+    "llvm-bc" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/SaliencyEngine.bc",
+    "object" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/SaliencyEngine.o",
+    "swift-dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/SaliencyEngine.swiftdeps",
+    "swiftmodule" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/SaliencyEngine~partial.swiftmodule"
+  },
+  "/Users/murakamimaxi/Desktop/コード/washokulens_app/WashokuLensAppCore/Package.swift" : {
+    "const-values" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/Package.swiftconstvalues",
+    "dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/Package.d",
+    "diagnostics" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/Package.dia",
+    "index-unit-output-path" : "/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/Package.o",
+    "llvm-bc" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/Package.bc",
+    "object" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/Package.o",
+    "swift-dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/Package.swiftdeps",
+    "swiftmodule" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/Package~partial.swiftmodule"
+  },
+  "/Users/murakamimaxi/Desktop/コード/washokulens_app/WashokuLensAppCore/Services/AutoplayController.swift" : {
+    "const-values" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/AutoplayController.swiftconstvalues",
+    "dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/AutoplayController.d",
+    "diagnostics" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/AutoplayController.dia",
+    "index-unit-output-path" : "/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/AutoplayController.o",
+    "llvm-bc" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/AutoplayController.bc",
+    "object" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/AutoplayController.o",
+    "swift-dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/AutoplayController.swiftdeps",
+    "swiftmodule" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/AutoplayController~partial.swiftmodule"
+  },
+  "/Users/murakamimaxi/Desktop/コード/washokulens_app/WashokuLensAppCore/Services/DemoController.swift" : {
+    "const-values" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/DemoController.swiftconstvalues",
+    "dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/DemoController.d",
+    "diagnostics" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/DemoController.dia",
+    "index-unit-output-path" : "/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/DemoController.o",
+    "llvm-bc" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/DemoController.bc",
+    "object" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/DemoController.o",
+    "swift-dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/DemoController.swiftdeps",
+    "swiftmodule" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/DemoController~partial.swiftmodule"
+  },
+  "/Users/murakamimaxi/Desktop/コード/washokulens_app/WashokuLensAppCore/Services/HapticsManager.swift" : {
+    "const-values" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/HapticsManager.swiftconstvalues",
+    "dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/HapticsManager.d",
+    "diagnostics" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/HapticsManager.dia",
+    "index-unit-output-path" : "/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/HapticsManager.o",
+    "llvm-bc" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/HapticsManager.bc",
+    "object" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/HapticsManager.o",
+    "swift-dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/HapticsManager.swiftdeps",
+    "swiftmodule" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/HapticsManager~partial.swiftmodule"
+  },
+  "/Users/murakamimaxi/Desktop/コード/washokulens_app/WashokuLensAppCore/UI/About/AboutView.swift" : {
+    "const-values" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/AboutView.swiftconstvalues",
+    "dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/AboutView.d",
+    "diagnostics" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/AboutView.dia",
+    "index-unit-output-path" : "/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/AboutView.o",
+    "llvm-bc" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/AboutView.bc",
+    "object" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/AboutView.o",
+    "swift-dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/AboutView.swiftdeps",
+    "swiftmodule" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/AboutView~partial.swiftmodule"
+  },
+  "/Users/murakamimaxi/Desktop/コード/washokulens_app/WashokuLensAppCore/UI/Accessibility/AccessibilityPreviewView.swift" : {
+    "const-values" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/AccessibilityPreviewView.swiftconstvalues",
+    "dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/AccessibilityPreviewView.d",
+    "diagnostics" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/AccessibilityPreviewView.dia",
+    "index-unit-output-path" : "/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/AccessibilityPreviewView.o",
+    "llvm-bc" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/AccessibilityPreviewView.bc",
+    "object" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/AccessibilityPreviewView.o",
+    "swift-dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/AccessibilityPreviewView.swiftdeps",
+    "swiftmodule" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/AccessibilityPreviewView~partial.swiftmodule"
+  },
+  "/Users/murakamimaxi/Desktop/コード/washokulens_app/WashokuLensAppCore/UI/Capture/CaptureView.swift" : {
+    "const-values" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/CaptureView.swiftconstvalues",
+    "dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/CaptureView.d",
+    "diagnostics" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/CaptureView.dia",
+    "index-unit-output-path" : "/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/CaptureView.o",
+    "llvm-bc" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/CaptureView.bc",
+    "object" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/CaptureView.o",
+    "swift-dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/CaptureView.swiftdeps",
+    "swiftmodule" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/CaptureView~partial.swiftmodule"
+  },
+  "/Users/murakamimaxi/Desktop/コード/washokulens_app/WashokuLensAppCore/UI/Demo/GuidedDemoView.swift" : {
+    "const-values" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/GuidedDemoView.swiftconstvalues",
+    "dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/GuidedDemoView.d",
+    "diagnostics" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/GuidedDemoView.dia",
+    "index-unit-output-path" : "/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/GuidedDemoView.o",
+    "llvm-bc" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/GuidedDemoView.bc",
+    "object" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/GuidedDemoView.o",
+    "swift-dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/GuidedDemoView.swiftdeps",
+    "swiftmodule" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/GuidedDemoView~partial.swiftmodule"
+  },
+  "/Users/murakamimaxi/Desktop/コード/washokulens_app/WashokuLensAppCore/UI/Demo/QuickTourView.swift" : {
+    "const-values" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/QuickTourView.swiftconstvalues",
+    "dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/QuickTourView.d",
+    "diagnostics" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/QuickTourView.dia",
+    "index-unit-output-path" : "/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/QuickTourView.o",
+    "llvm-bc" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/QuickTourView.bc",
+    "object" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/QuickTourView.o",
+    "swift-dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/QuickTourView.swiftdeps",
+    "swiftmodule" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/QuickTourView~partial.swiftmodule"
+  },
+  "/Users/murakamimaxi/Desktop/コード/washokulens_app/WashokuLensAppCore/UI/Home/HomeView.swift" : {
+    "const-values" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/HomeView.swiftconstvalues",
+    "dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/HomeView.d",
+    "diagnostics" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/HomeView.dia",
+    "index-unit-output-path" : "/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/HomeView.o",
+    "llvm-bc" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/HomeView.bc",
+    "object" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/HomeView.o",
+    "swift-dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/HomeView.swiftdeps",
+    "swiftmodule" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/HomeView~partial.swiftmodule"
+  },
+  "/Users/murakamimaxi/Desktop/コード/washokulens_app/WashokuLensAppCore/UI/Home/StartMenuView.swift" : {
+    "const-values" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/StartMenuView.swiftconstvalues",
+    "dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/StartMenuView.d",
+    "diagnostics" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/StartMenuView.dia",
+    "index-unit-output-path" : "/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/StartMenuView.o",
+    "llvm-bc" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/StartMenuView.bc",
+    "object" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/StartMenuView.o",
+    "swift-dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/StartMenuView.swiftdeps",
+    "swiftmodule" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/StartMenuView~partial.swiftmodule"
+  },
+  "/Users/murakamimaxi/Desktop/コード/washokulens_app/WashokuLensAppCore/UI/Learn/Components/CulturalBadgeView.swift" : {
+    "const-values" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/CulturalBadgeView.swiftconstvalues",
+    "dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/CulturalBadgeView.d",
+    "diagnostics" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/CulturalBadgeView.dia",
+    "index-unit-output-path" : "/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/CulturalBadgeView.o",
+    "llvm-bc" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/CulturalBadgeView.bc",
+    "object" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/CulturalBadgeView.o",
+    "swift-dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/CulturalBadgeView.swiftdeps",
+    "swiftmodule" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/CulturalBadgeView~partial.swiftmodule"
+  },
+  "/Users/murakamimaxi/Desktop/コード/washokulens_app/WashokuLensAppCore/UI/Learn/Components/HowCardView.swift" : {
+    "const-values" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/HowCardView.swiftconstvalues",
+    "dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/HowCardView.d",
+    "diagnostics" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/HowCardView.dia",
+    "index-unit-output-path" : "/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/HowCardView.o",
+    "llvm-bc" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/HowCardView.bc",
+    "object" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/HowCardView.o",
+    "swift-dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/HowCardView.swiftdeps",
+    "swiftmodule" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/HowCardView~partial.swiftmodule"
+  },
+  "/Users/murakamimaxi/Desktop/コード/washokulens_app/WashokuLensAppCore/UI/Learn/Components/MeaningPopup.swift" : {
+    "const-values" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/MeaningPopup.swiftconstvalues",
+    "dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/MeaningPopup.d",
+    "diagnostics" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/MeaningPopup.dia",
+    "index-unit-output-path" : "/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/MeaningPopup.o",
+    "llvm-bc" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/MeaningPopup.bc",
+    "object" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/MeaningPopup.o",
+    "swift-dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/MeaningPopup.swiftdeps",
+    "swiftmodule" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/MeaningPopup~partial.swiftmodule"
+  },
+  "/Users/murakamimaxi/Desktop/コード/washokulens_app/WashokuLensAppCore/UI/Learn/Components/SourceCitationView.swift" : {
+    "const-values" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/SourceCitationView.swiftconstvalues",
+    "dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/SourceCitationView.d",
+    "diagnostics" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/SourceCitationView.dia",
+    "index-unit-output-path" : "/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/SourceCitationView.o",
+    "llvm-bc" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/SourceCitationView.bc",
+    "object" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/SourceCitationView.o",
+    "swift-dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/SourceCitationView.swiftdeps",
+    "swiftmodule" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/SourceCitationView~partial.swiftmodule"
+  },
+  "/Users/murakamimaxi/Desktop/コード/washokulens_app/WashokuLensAppCore/UI/Learn/Components/StoryCardView.swift" : {
+    "const-values" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/StoryCardView.swiftconstvalues",
+    "dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/StoryCardView.d",
+    "diagnostics" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/StoryCardView.dia",
+    "index-unit-output-path" : "/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/StoryCardView.o",
+    "llvm-bc" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/StoryCardView.bc",
+    "object" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/StoryCardView.o",
+    "swift-dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/StoryCardView.swiftdeps",
+    "swiftmodule" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/StoryCardView~partial.swiftmodule"
+  },
+  "/Users/murakamimaxi/Desktop/コード/washokulens_app/WashokuLensAppCore/UI/Learn/Components/TipCardView.swift" : {
+    "const-values" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/TipCardView.swiftconstvalues",
+    "dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/TipCardView.d",
+    "diagnostics" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/TipCardView.dia",
+    "index-unit-output-path" : "/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/TipCardView.o",
+    "llvm-bc" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/TipCardView.bc",
+    "object" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/TipCardView.o",
+    "swift-dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/TipCardView.swiftdeps",
+    "swiftmodule" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/TipCardView~partial.swiftmodule"
+  },
+  "/Users/murakamimaxi/Desktop/コード/washokulens_app/WashokuLensAppCore/UI/Learn/ConfidenceGaugeView.swift" : {
+    "const-values" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/ConfidenceGaugeView.swiftconstvalues",
+    "dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/ConfidenceGaugeView.d",
+    "diagnostics" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/ConfidenceGaugeView.dia",
+    "index-unit-output-path" : "/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/ConfidenceGaugeView.o",
+    "llvm-bc" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/ConfidenceGaugeView.bc",
+    "object" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/ConfidenceGaugeView.o",
+    "swift-dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/ConfidenceGaugeView.swiftdeps",
+    "swiftmodule" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/ConfidenceGaugeView~partial.swiftmodule"
+  },
+  "/Users/murakamimaxi/Desktop/コード/washokulens_app/WashokuLensAppCore/UI/Learn/EmpathyMeterView.swift" : {
+    "const-values" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/EmpathyMeterView.swiftconstvalues",
+    "dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/EmpathyMeterView.d",
+    "diagnostics" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/EmpathyMeterView.dia",
+    "index-unit-output-path" : "/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/EmpathyMeterView.o",
+    "llvm-bc" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/EmpathyMeterView.bc",
+    "object" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/EmpathyMeterView.o",
+    "swift-dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/EmpathyMeterView.swiftdeps",
+    "swiftmodule" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/EmpathyMeterView~partial.swiftmodule"
+  },
+  "/Users/murakamimaxi/Desktop/コード/washokulens_app/WashokuLensAppCore/UI/Learn/ExplainabilityView.swift" : {
+    "const-values" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/ExplainabilityView.swiftconstvalues",
+    "dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/ExplainabilityView.d",
+    "diagnostics" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/ExplainabilityView.dia",
+    "index-unit-output-path" : "/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/ExplainabilityView.o",
+    "llvm-bc" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/ExplainabilityView.bc",
+    "object" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/ExplainabilityView.o",
+    "swift-dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/ExplainabilityView.swiftdeps",
+    "swiftmodule" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/ExplainabilityView~partial.swiftmodule"
+  },
+  "/Users/murakamimaxi/Desktop/コード/washokulens_app/WashokuLensAppCore/UI/Learn/LearnView.swift" : {
+    "const-values" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/LearnView.swiftconstvalues",
+    "dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/LearnView.d",
+    "diagnostics" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/LearnView.dia",
+    "index-unit-output-path" : "/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/LearnView.o",
+    "llvm-bc" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/LearnView.bc",
+    "object" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/LearnView.o",
+    "swift-dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/LearnView.swiftdeps",
+    "swiftmodule" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/LearnView~partial.swiftmodule"
+  },
+  "/Users/murakamimaxi/Desktop/コード/washokulens_app/WashokuLensAppCore/UI/Learn/RespectfulBiteView.swift" : {
+    "const-values" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/RespectfulBiteView.swiftconstvalues",
+    "dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/RespectfulBiteView.d",
+    "diagnostics" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/RespectfulBiteView.dia",
+    "index-unit-output-path" : "/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/RespectfulBiteView.o",
+    "llvm-bc" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/RespectfulBiteView.bc",
+    "object" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/RespectfulBiteView.o",
+    "swift-dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/RespectfulBiteView.swiftdeps",
+    "swiftmodule" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/RespectfulBiteView~partial.swiftmodule"
+  },
+  "/Users/murakamimaxi/Desktop/コード/washokulens_app/WashokuLensAppCore/UI/Learn/UnidentifiedHeaderView.swift" : {
+    "const-values" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/UnidentifiedHeaderView.swiftconstvalues",
+    "dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/UnidentifiedHeaderView.d",
+    "diagnostics" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/UnidentifiedHeaderView.dia",
+    "index-unit-output-path" : "/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/UnidentifiedHeaderView.o",
+    "llvm-bc" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/UnidentifiedHeaderView.bc",
+    "object" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/UnidentifiedHeaderView.o",
+    "swift-dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/UnidentifiedHeaderView.swiftdeps",
+    "swiftmodule" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/UnidentifiedHeaderView~partial.swiftmodule"
+  },
+  "/Users/murakamimaxi/Desktop/コード/washokulens_app/WashokuLensAppCore/UI/Picker/CategoryPickerView.swift" : {
+    "const-values" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/CategoryPickerView.swiftconstvalues",
+    "dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/CategoryPickerView.d",
+    "diagnostics" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/CategoryPickerView.dia",
+    "index-unit-output-path" : "/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/CategoryPickerView.o",
+    "llvm-bc" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/CategoryPickerView.bc",
+    "object" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/CategoryPickerView.o",
+    "swift-dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/CategoryPickerView.swiftdeps",
+    "swiftmodule" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/CategoryPickerView~partial.swiftmodule"
+  },
+  "/Users/murakamimaxi/Desktop/コード/washokulens_app/WashokuLensAppCore/Utils/AdaptiveAnimation.swift" : {
+    "const-values" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/AdaptiveAnimation.swiftconstvalues",
+    "dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/AdaptiveAnimation.d",
+    "diagnostics" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/AdaptiveAnimation.dia",
+    "index-unit-output-path" : "/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/AdaptiveAnimation.o",
+    "llvm-bc" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/AdaptiveAnimation.bc",
+    "object" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/AdaptiveAnimation.o",
+    "swift-dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/AdaptiveAnimation.swiftdeps",
+    "swiftmodule" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/AdaptiveAnimation~partial.swiftmodule"
+  },
+  "/Users/murakamimaxi/Desktop/コード/washokulens_app/WashokuLensAppCore/Utils/DesignSystem.swift" : {
+    "const-values" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/DesignSystem.swiftconstvalues",
+    "dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/DesignSystem.d",
+    "diagnostics" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/DesignSystem.dia",
+    "index-unit-output-path" : "/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/DesignSystem.o",
+    "llvm-bc" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/DesignSystem.bc",
+    "object" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/DesignSystem.o",
+    "swift-dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/DesignSystem.swiftdeps",
+    "swiftmodule" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/DesignSystem~partial.swiftmodule"
+  },
+  "/Users/murakamimaxi/Desktop/コード/washokulens_app/WashokuLensAppCore/Utils/KintsugiBackground.swift" : {
+    "const-values" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/KintsugiBackground.swiftconstvalues",
+    "dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/KintsugiBackground.d",
+    "diagnostics" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/KintsugiBackground.dia",
+    "index-unit-output-path" : "/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/KintsugiBackground.o",
+    "llvm-bc" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/KintsugiBackground.bc",
+    "object" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/KintsugiBackground.o",
+    "swift-dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/KintsugiBackground.swiftdeps",
+    "swiftmodule" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/KintsugiBackground~partial.swiftmodule"
+  },
+  "/Users/murakamimaxi/Desktop/コード/washokulens_app/WashokuLensAppCore/WashokuLensApp.swift" : {
+    "const-values" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/WashokuLensApp.swiftconstvalues",
+    "dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/WashokuLensApp.d",
+    "diagnostics" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/WashokuLensApp.dia",
+    "index-unit-output-path" : "/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/WashokuLensApp.o",
+    "llvm-bc" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/WashokuLensApp.bc",
+    "object" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/WashokuLensApp.o",
+    "swift-dependencies" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/WashokuLensApp.swiftdeps",
+    "swiftmodule" : "/Users/murakamimaxi/Desktop/コード/washokulens_app/build/WashokuLens.build/Debug-iphoneos/WashokuLens.build/Objects-normal/arm64/WashokuLensApp~partial.swiftmodule"
+  }
+}

@@ -1,0 +1,148 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  font-size: 14px;
+}
+.v8_2 {
+  width: 402px;
+  height: 874px;
+  background: rgba(3,63,115,1);
+  opacity: 1;
+  position: relative;
+  top: 0px;
+  left: 0px;
+  overflow: hidden;
+}
+.v4_93 {
+  width: 261px;
+  height: 66px;
+  background: rgba(242,188,121,1);
+  opacity: 1;
+  position: absolute;
+  top: 646px;
+  left: 74px;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+  border-bottom-left-radius: 15px;
+  border-bottom-right-radius: 15px;
+  overflow: hidden;
+}
+.v4_5 {
+  width: 316px;
+  height: 321px;
+  background: url("../images/v4_5.png");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  opacity: 1;
+  position: absolute;
+  top: 295px;
+  left: 14px;
+  overflow: hidden;
+}
+.v4_32 {
+  width: 330px;
+  height: 330px;
+  background: url("../images/v4_32.png");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  opacity: 1;
+  position: absolute;
+  top: 157px;
+  left: 59px;
+  overflow: hidden;
+}
+.v4_33 {
+  width: 330px;
+  height: 330px;
+  background: rgba(217,217,217,1);
+  opacity: 1;
+  position: relative;
+  top: 0px;
+  left: 0px;
+  border-radius: 50%;
+}
+.v4_35 {
+  width: 321px;
+  height: 321px;
+  background: url("../images/v4_35.png");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  opacity: 1;
+  position: absolute;
+  top: 161px;
+  left: 63px;
+  overflow: hidden;
+}
+.v4_36 {
+  width: 321px;
+  height: 321px;
+  background: rgba(217,217,217,1);
+  opacity: 1;
+  position: relative;
+  top: 0px;
+  left: 0px;
+  border-radius: 50%;
+}
+.name {
+  color: #fff;
+}
+.name {
+  color: #fff;
+}
+.name {
+  color: #fff;
+}
+.name {
+  color: #fff;
+}
+.name {
+  color: #fff;
+}
+.name {
+  color: #fff;
+}
+.name {
+  color: #fff;
+}
+.name {
+  color: #fff;
+}
+.name {
+  color: #fff;
+}
+.name {
+  color: #fff;
+}
+.name {
+  color: #fff;
+}
+.v4_91 {
+  width: 261px;
+  height: 66px;
+  background: rgba(217,217,217,1);
+  opacity: 1;
+  position: absolute;
+  top: 641px;
+  left: 71px;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+  border-bottom-left-radius: 15px;
+  border-bottom-right-radius: 15px;
+  overflow: hidden;
+}
+.v4_92 {
+  width: 322px;
+  color: rgba(2,48,89,1);
+  position: absolute;
+  top: 650px;
+  left: 40px;
+  font-family: Inter;
+  font-weight: Bold;
+  font-size: 40px;
+  opacity: 1;
+  text-align: center;
+}
